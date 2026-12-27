@@ -569,6 +569,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[unslop](https://github.com/seira-14/unslop)** — One anti-slop `SKILL.md` suite for human prose, UI craft, code discipline and honest reasoning, with a dependency-free audit CLI, English and Indonesian prose profiles, and an Antigravity install script. `SKILL.md + Audit CLI`
 - 🔵 **[XO English MCP (`xoenglish-mcp`)](https://www.xoenglish.com/)** ([Repo](https://github.com/xoenglish/xoenglish-mcp)) — Zero-dependency `MIT` `stdio` MCP (`npx -y xoenglish-mcp`, Official Registry) & Antigravity `SKILL.md` searching 4.84M timestamped TV, film, TED & book lines with 4-register ratios and slot matching. `Cross-Platform · MCP + Skill`
 - 🟢 **[QR Code & Barcode Scanner](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-plugin)** — Reads QR codes and barcodes in a picture of the project and returns their text (QR, Data Matrix, Aztec, PDF417, EAN, UPC, Code 128). Runs on your computer with Node.js, without an account; the engine comes from npm. `MCP + Skill`
+- 🟢 **[LaTeX Studio (`latex-studio`)](https://github.com/Anthony-Li-Anran/antigravity-latex-studio)** — Zero-dependency split-pane LaTeX MCP App with CodeMirror 6 autocomplete, syntax linting, offline KaTeX formula preview, vector PDF.js viewer, bidirectional SyncTeX, multi-pass TeX compilation, and PDF-to-chat quoting. `Cross-Platform · MCP App + Skill`
 
 ### Web search
 
