@@ -563,6 +563,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[EazyReader for Antigravity](https://github.com/Chiadok/eazyreader-antigravity-plugin)** — Connects Antigravity to the hosted EazyReader MCP server (Streamable HTTP, no sign-in) with three read-only tools and a `/read-in-eazyreader` skill, so the agent can show Markdown it wrote in a clean reading view or make an Open in EazyReader link. `MCP + Skill`
 - 🟢 **[unslop](https://github.com/seira-14/unslop)** — One anti-slop `SKILL.md` suite for human prose, UI craft, code discipline and honest reasoning, with a dependency-free audit CLI, English and Indonesian prose profiles, and an Antigravity install script. `SKILL.md + Audit CLI`
 - 🔵 **[XO English MCP (`xoenglish-mcp`)](https://www.xoenglish.com/)** ([Repo](https://github.com/xoenglish/xoenglish-mcp)) — Zero-dependency `MIT` `stdio` MCP (`npx -y xoenglish-mcp`, Official Registry) & Antigravity `SKILL.md` searching 4.84M timestamped TV, film, TED & book lines with 4-register ratios and slot matching. `Cross-Platform · MCP + Skill`
+- 🟢 **[LaTeX Studio (`latex-studio`)](https://github.com/Anthony-Li-Anran/antigravity-latex-studio)** — Zero-dependency split-pane LaTeX MCP App with CodeMirror 6 autocomplete, syntax linting, offline KaTeX formula preview, vector PDF.js viewer, bidirectional SyncTeX, multi-pass TeX compilation, and PDF-to-chat quoting. `Cross-Platform · MCP App + Skill`
 
 ### Web search
 
