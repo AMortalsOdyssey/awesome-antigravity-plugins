@@ -142,6 +142,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[Antigravity Resets](https://antigravity-resets.com/)** ([Repo](https://github.com/alexj11324/Antigravity-resets)) — Login-free multilingual (`EN` / `zh-CN` / `zh-TW` / `JA` / `KO`) tracker of Google Antigravity global quota resets with reset history, browser, Telegram and email alerts, a keyless JSON API and an MCP server. `Web Tracker`
 - 🟢 **[Token Maxxing](https://github.com/ghostLLC/token-maxxing)** — Local-first MCP App dashboard tracking 0-token 5h/weekly/monthly quotas across Antigravity, Codex, Claude Code, and Kimi, with a 3-mode heatmap, API-equivalent cost donuts, and an optional quota-aware CLI dispatch skill. `Cross-Platform · MCP App + Skill`
 - 🔵 **[GeminiReset](https://www.geminireset.net/)** — Hosted tracker of public Antigravity quota-reset announcements: 19 verified resets, each linked to its original post, with a free keyless JSON API, RSS, iCal and a read-only remote MCP server (`/mcp`). `Web tracker · Remote MCP`
+- 🔵 **[Antigravity Reset Tracker](https://reset-antigravity.com/)** ([Repo](https://github.com/NileDD/antigravity-resets)) — Open-source 5-locale (`EN` / `zh-CN` / `zh-Hant` / `JA` / `KO`) Antigravity global quota reset tracker with verified X Snowflake archives, Banked Reset guide, email/RSS alerts, SVG badge, and keyless CC BY 4.0 JSON API. `Web Tracker · API + Badge`
 
 ### Live monitors
 

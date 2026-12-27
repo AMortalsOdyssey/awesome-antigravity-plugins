@@ -142,6 +142,7 @@
 - 🔵 **[Antigravity Resets](https://antigravity-resets.com/)**（[源码仓库](https://github.com/alexj11324/Antigravity-resets)） — 免登录多语言（英 / 简中 / 繁中 / 日 / 韩）Antigravity 全局配额重置追踪站，含重置历史，支持浏览器、Telegram 与邮件提醒，并提供免密钥 JSON API 与 MCP 服务。`Web Tracker`
 - 🟢 **[Token Maxxing](https://github.com/ghostLLC/token-maxxing)** — 本地优先 MCP App 看板：零 Token 追踪 Antigravity、Codex、Claude Code 与 Kimi 实时额度，提供日/周/月三态热力图、厂商聚合费用环图及可选额度感知 CLI 派单技能。`Cross-Platform · MCP App + Skill`
 - 🔵 **[GeminiReset](https://www.geminireset.net/)** — 托管型 Antigravity 配额重置公告追踪站：19 次已核实重置，均附原帖；提供免费免密钥 JSON API、RSS、iCal 与只读远程 MCP 服务。`Web tracker · Remote MCP`
+- 🔵 **[Antigravity Reset Tracker](https://reset-antigravity.com/zh/)**（[源码仓库](https://github.com/NileDD/antigravity-resets)） — 开源五语（英/简中/繁中/日/韩）Antigravity 全球配额重置追踪站，含 X Snowflake 实锤归档、Banked Reset 指南、邮件/RSS 提醒、动态徽章及免密钥 CC BY 4.0 JSON API。`Web Tracker · API + Badge`
 
 ### 实时用量监控
 
