@@ -563,6 +563,7 @@
 - 🔵 **[EazyReader for Antigravity](https://github.com/Chiadok/eazyreader-antigravity-plugin)** — 将 Antigravity 连接到托管的 EazyReader MCP 服务器（Streamable HTTP，无需登录），提供三个只读工具和 `/read-in-eazyreader` 技能，让智能体把写好的 Markdown 显示为清晰的阅读视图，或生成 Open in EazyReader 链接。`MCP + Skill`
 - 🟢 **[unslop](https://github.com/seira-14/unslop)** — 面向 Google Antigravity 的去 AI 味技能：人味文风、界面设计、代码克制与诚实推理，附零依赖审计 CLI、英文与印尼文文风配置及 Antigravity 安装脚本。`SKILL.md + 审计 CLI`
 - 🔵 **[XO English MCP（`xoenglish-mcp`）](https://www.xoenglish.com/)**（[源码仓库](https://github.com/xoenglish/xoenglish-mcp)） — 零依赖 `MIT` 本地 `stdio` MCP（`npx -y xoenglish-mcp`，官方注册）与 `SKILL.md` 技能，免 Key 检索 484 万句影视、TED 与名著语料，支持四维语域对比与代词槽位匹配。`跨平台 · MCP + Skill`
+- 🟢 **[QR Code & Barcode Scanner](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-plugin)** — 读取项目图片中的二维码和条形码并返回文本（QR、Data Matrix、Aztec、PDF417、EAN、UPC、Code 128）。用 Node.js 在本机运行，无需账号；引擎从 npm 下载。`MCP + Skill`
 
 ### 网页搜索与采集
 
