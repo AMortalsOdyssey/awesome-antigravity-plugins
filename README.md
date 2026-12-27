@@ -348,6 +348,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 
 - 🟢 **[Postman Studio (`agy-postman`)](https://github.com/biTQ-m/agy-postman)** — Zero-dependency visual HTTP, REST & SSE API workbench inside the Auxiliary Pane with a zero-CORS local Node proxy, DNS/TLS/TTFB waterfall, live `transcript.jsonl` endpoint sniffer, Postman v2.1 import/export, and concurrency benchmarking. `Aux Pane Sidecar + Skill`
 - 🔵 **[Carbium](https://github.com/carbium-sh/carbium-js/tree/main/plugins/carbium)** ([Repo](https://github.com/carbium-sh/carbium-js)) — MIT plugin with a Solana API skill and a local `stdio` MCP server that calls Carbium's hosted API: RPC and DAS reads, router quotes, unsigned transactions and docs search. Quotes and docs need no key. Read-only by default; it never signs or sends. `MCP + Skill`
+- 🔵 **[Amonit](https://github.com/amonitdev/amonit-mcp-plugins/tree/main/antigravity)** ([Repo](https://github.com/amonitdev/amonit-mcp-plugins)) — MIT plugin connecting Amonit's hosted on-call alerting MCP server (OAuth sign-in; the service is closed source): who is on call, open alerts, acknowledge or resolve, notes, overrides. No hooks or scripts. `MCP`
 
 | Plugin | Catalog ID | Highlights |
 | :--- | :--- | :--- |
