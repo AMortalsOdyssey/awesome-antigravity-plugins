@@ -702,6 +702,7 @@
 - 🟢 **[Antigravity Skills (`rmyndharis`)](https://github.com/rmyndharis/antigravity-skills)** — 社区精选的 Google Antigravity 综合技能库，覆盖前后端架构、测试、安全与运维全栈场景。`Skill Library`
 - 🔴 **[Antigravity Skills Engine](https://github.com/buiquangvu235/antigravity-skills-engine)** — 按专业工程赛道模块化组织的自主软件工程智能体技能集合。`Skill Suite`
 - 🟢 **[Wondel.ai Skills](https://github.com/wondelai/skills)** — 10 个 MIT 开源插件，共 67 个 `SKILL.md` 技能，把知名商业、设计和工程书籍的方法用到你自己的产品上；不含脚本、Hook 或 MCP 服务器。`跨平台 · 10 Plugins + 67 Skills`
+- 🟢 **[Awesome CLI for Agents](https://github.com/PerrinYong/awesome-cli-for-agents)** — CC0-1.0 开源的按需选型 `SKILL.md`、在线标签筛选目录与 `llms.txt` 索引，收录九大研发工作流下 94 款支持 `--json`、非交互与低 Token 的命令行及无头工具。`跨平台 · Skill + 在线目录`
 
 ---
 
