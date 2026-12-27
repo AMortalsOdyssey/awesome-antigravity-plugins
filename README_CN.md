@@ -69,6 +69,7 @@
 - 🔵 **[Voice Mic](https://github.com/PrySky-Labs/gemini-voice-mic)** — 零外部依赖（`MIT`）支持 100+ 语言的语音听写与音频转写插件、CLI 及 `stdio` MCP 服务，自动注入工作区安全文件名提升代码术语识别率，支持去口误精简模式与一键英文翻译。`Plugin + MCP + IDE Extension`
 - 🟢 **[AGYTaskChime (`task-chime`)](https://github.com/UnC1ear/AGYTaskChime)** — 零上下文占用的原生生命周期 Hook 提示音与桌面通知插件，内置 4 套纯 Node.js 合成 WAV 主题，区分任务完成、报错超限与提问等待，支持耗时阈值、fullyIdle 防误报、单对话静音与 doctor 诊断 CLI。 `Cross-Platform · Hooks + CLI`
 - 🟢 **[Warcraft Research Complete (`warcraft-research-complete`)](https://github.com/timail/warcraft-research-complete)** — 零后台进程的 `Stop` 生命周期 Hook 语音提示插件：默认开启巴别塔模式（每轮结束在 7 种语言共 30 条经 SHA-256 校验的魔兽争霸 III 完成语音中随机播放），支持自定义语言池与 `/warcraft-sound`。`Cross-Platform · Hooks + Skill`
+- 🔵 **[Antigravity Toast Reply (`task-done-notify`)](https://github.com/Santosjorgenson/antigravity-toast-reply)** — Windows 11 深色 Fluent 悬浮通知与快捷回复 Sidecar：支持 `Enter` 直发回复（`agentapi send-message --as-user`）与 `Shift+Enter` 换行，带精炼摘要、一键展开全文、子 Agent 过滤、切回对话自动收起与自定义提示音。`Windows · Sidecar + Hooks`
 
 ### 桌宠与表情
 

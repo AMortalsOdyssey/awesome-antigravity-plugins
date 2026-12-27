@@ -69,6 +69,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[Voice Mic](https://github.com/PrySky-Labs/gemini-voice-mic)** — Zero-dependency (`MIT`) 100+ language voice dictation & audio transcription plugin, CLI, and `stdio` MCP server feeding safe workspace filenames as vocabulary hints with Clean-Takes mode and English translation. `Plugin + MCP + IDE Extension`
 - 🟢 **[AGYTaskChime (`task-chime`)](https://github.com/UnC1ear/AGYTaskChime)** — Zero-context lifecycle hook plugin with 4 synthesized WAV chime themes and optional concurrent OS toast alerts for task completion, errors, and input prompts, featuring turn-duration filtering, fullyIdle checks, per-chat mute, and diagnostics CLI. `Cross-Platform · Hooks + CLI`
 - 🟢 **[Warcraft Research Complete (`warcraft-research-complete`)](https://github.com/timail/warcraft-research-complete)** — Zero-daemon `Stop` hook plugin playing 30 SHA-256-verified Warcraft III completion voice lines in Babylon Mode (random language per turn across 7 languages), with language pool config and `/warcraft-sound`. `Cross-Platform · Hooks + Skill`
+- 🔵 **[Antigravity Toast Reply (`task-done-notify`)](https://github.com/Santosjorgenson/antigravity-toast-reply)** — Windows 11 dark Fluent notification card & quick-reply sidecar: send inline replies via `agentapi send-message --as-user` (`Enter` send / `Shift+Enter` newline), with expandable full-text summaries, subagent filtering, focus auto-retract, and custom sounds. `Windows · Sidecar + Hooks`
 
 ### Pets & stickers
 
