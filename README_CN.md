@@ -177,6 +177,7 @@
 - 🔵 **[AGY Context (`richuff`)](https://github.com/richuff/agy-context)** — 纯本地 Antigravity 会话统计插件，提供侧边栏面板与全局总览仪表盘，展示 Token 用量、上下文窗口消耗、成本估算、活跃时长、工具调用与文件变更活动。`Sidecar + Skill + CDP`
 - 🟢 **[AGY Usage (`ahmetdotsh`)](https://github.com/ahmetdotsh/agy-usage)** — 原生 Sidecar 插件，统计历史 Token 用量、API 等价成本估算与缓存节省金额。`Aux Pane Sidecar`
 - 🟢 **[TokenOps](https://github.com/theagentplane/tokenops/tree/main/integrations/antigravity)**（[源码仓库](https://github.com/theagentplane/tokenops)） — 本地诊断插件：读取 agy、App 与 IDE 的会话记录，按 token 消耗列出排名靠前的提示、原因与改进方法，无需调用模型；可选省流 Hooks 在缓存过期后的首条消息前提醒，并支持花费上限。`Cross-Platform · Hooks + Skills`
+- 🔵 **[Antigravity Companion](https://github.com/Jacksunwei/agy-companion)** — 单文件 Rust 插件（`Apache-2.0`），将 ChatGPT Codex、Ollama、OpenRouter（ZDR）、OpenCode Go 与 Gemini API 接入原生模型选择器，含用量/缓存/成本侧边栏与配额 MCP。`Rust Sidecar + MCP + Skills`
 
 ### 终端状态栏
 

@@ -177,6 +177,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[AGY Context (`richuff`)](https://github.com/richuff/agy-context)** — Local-only Antigravity session analytics plugin providing a side-panel view and overview dashboard for token usage, context window consumption, cost, active time, tool calls, and file activity. `Sidecar + Skill + CDP`
 - 🟢 **[AGY Usage (`ahmetdotsh`)](https://github.com/ahmetdotsh/agy-usage)** — Native sidecar plugin for token usage analytics, API-equivalent cost estimation, and prompt cache savings. `Aux Pane Sidecar`
 - 🟢 **[TokenOps](https://github.com/theagentplane/tokenops/tree/main/integrations/antigravity)** ([Repo](https://github.com/theagentplane/tokenops)) — Local doctor that reads agy, App and IDE transcripts to name the prompts that cost the most, why, and what to change, with no model call; opt-in saver hooks add a resume guard after cache-expiring breaks and a spend cap. `Cross-Platform · Hooks + Skills`
+- 🔵 **[Antigravity Companion](https://github.com/Jacksunwei/agy-companion)** — Single-binary Rust (`Apache-2.0`) plugin connecting ChatGPT Codex, Ollama Cloud, local Ollama, OpenRouter (ZDR), OpenCode Go, and Gemini API to Antigravity's native model picker, with a Monitor/Usage/Settings sidecar and quota MCP. `Rust Sidecar + MCP + Skills`
 
 ### CLI status lines
 
