@@ -229,6 +229,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[Compaction Guard](https://github.com/Riho-He/antigravity-compaction-guard)** — Zero-dependency Python 3.9+ context watchdog and SHA-256 revision-pinned `/handoff` relay that alerts before 260k/300k TTFT cliffs and 30m+ KV-cache cold replays, with crash-safe ConversationService reconciliation and a local log benchmark. `macOS · Linux · Hooks + Skill + Rules`
 - 🟢 **[Token Saver](https://github.com/PrySky-Labs/context-copy-tokens)** — Zero-dependency (`MIT`), 100% offline workspace token auditor, 75% smaller code-signature skeleton extractor, and slim `git diff` packer excluding lockfiles and bundles. `Plugin + MCP + Skill + IDE Extension`
 - 🟢 **[outfold](https://github.com/pohorg43/outfold)** — Zero-dependency Node.js ESM tool-output compressor for Antigravity, OpenCode, Pi, and Claude Code: structurally compacts CLI, log, and MCP outputs in reversible `lossless` or `smart` modes with file-I/O immutability and optional RTK cascade. `Cross-Platform · Hooks + CLI`
+- 🟢 **[Antigravity CLI Rules (`antigravity-cli-rules`)](https://github.com/ngdtin979/antigravity-cli-rules)** — Pure `x86_64` NASM (`Apache-2.0`, zero dependencies) 9-tool `stdio` MCP accelerator combining RTK terminal output compression, BM25+Trigram RRF context search, PageRank code graph, 4-event safety hooks, and 14 global skills. `Cross-Platform · MCP + Hooks + Skills + CLI`
 
 ---
 

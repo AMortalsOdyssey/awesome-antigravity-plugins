@@ -229,6 +229,7 @@
 - 🟢 **[Compaction Guard](https://github.com/Riho-He/antigravity-compaction-guard)** — 纯 Python 3.9+ 标准库零依赖上下文守护与 SHA-256 固定版本 `/handoff` 接力插件：在 260k/300k 首字延迟悬崖前预警，支持崩溃安全会话对账与只读本地日志自测报告卡。`macOS · Linux · Hooks + Skill + Rules`
 - 🟢 **[Token Saver](https://github.com/PrySky-Labs/context-copy-tokens)** — 零外部依赖（`MIT`）、100% 纯离线工作区重度 Token 文件审计、代码函数签名骨架提取（节省 75% 上下文）与精简 `git diff` 打包插件。`Plugin + MCP + Skill + IDE Extension`
 - 🟢 **[outfold](https://github.com/pohorg43/outfold)** — 面向 Antigravity、OpenCode、Pi 与 Claude Code 的零依赖 Node.js ESM 工具输出压缩插件：按结构压缩终端、日志与 MCP 输出，支持可逆 `lossless` / `smart` 模式、文件读写免疫与可选 RTK 级联。`Cross-Platform · Hooks + CLI`
+- 🟢 **[Antigravity CLI Rules (`antigravity-cli-rules`)](https://github.com/ngdtin979/antigravity-cli-rules)** — 零依赖纯 `x86_64` NASM 汇编（`Apache-2.0`）构建的 9 工具 `stdio` MCP 加速服务，集成 RTK 终端输出压缩、BM25+三元组上下文检索、PageRank 代码图谱、4 事件安全钩子与 14 项全局技能。`Cross-Platform · MCP + Hooks + Skills + CLI`
 
 ---
 
