@@ -78,7 +78,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[Atom](https://github.com/Arnav8452/atom)** — Zero-dependency pixel mascot that stands on the Antigravity 2.0 Desktop prompt bar and lives in the `agy` CLI status line, reacting to agent state with 19 animated states, moods, five skins, and per-model quota sleep/wake. `Cross-Platform · Hooks + CLI statusLine`
 - 🔵 **[Gemini-chan Pet](https://github.com/richuff/gemini-pet)** — Animated 8-frame chibi Gemini-chan desktop pet perched on the composer bar with dangling seated feet, pickup/drop physics, live 5-hour/weekly quota bubbles, and 4-season frosted composer themes. `Cross-Platform · Sidecar + CDP`
 - 🔵 **[AGY Stickers (`agy-stickers`)](https://github.com/Vort3x-k/agy-stickers)** — Local bilingual meme & GIF MCP App: 0-image-token AI replies with anti-repeat & frequency rules, Alt+E / EN-ZH GIF suggest, folder drop, sticker-sheet splitter, 4-stage dedup, Fast/Precision 16-in-1 no-key vision tagging, and opt-in Sidecar+CDP / ASAR UI. `Cross-Platform · MCP App + Hook + Skill`
-- 🔵 **[AGY Hajimi Widget](https://github.com/BOlantha/agy-hajimi-widget)** — Hajimi-chan desktop widget with live Gemini/third-party quota bubbles, a per-model token ledger, reminders, sounds, custom roles and a draggable bubble-frame editor. `Windows · Sidecar + CDP UI`
+- 🔵 **[AGY Hajimi Widget](https://github.com/BOlantha/agy-hajimi-widget)** — Gemini-chan desktop widget with live Gemini/third-party quota bubbles, a per-model token ledger, reminders, sounds, custom roles and a draggable bubble-frame editor. `Windows · Sidecar + CDP UI`
 
 ### Interface controls
 
