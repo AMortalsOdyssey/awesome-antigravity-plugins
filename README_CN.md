@@ -78,7 +78,7 @@
 - 🔵 **[Atom](https://github.com/Arnav8452/atom)** — 零第三方运行时依赖的像素吉祥物插件：驻留在 Antigravity 2.0 输入栏与 `agy` CLI 状态栏中，随 Agent 状态切换 19 种动画、情绪与五款皮肤，并支持按配额休眠唤醒。`Cross-Platform · Hooks + CLI statusLine`
 - 🔵 **[Gemini-chan Pet](https://github.com/richuff/gemini-pet)** — 驻留输入框上沿的 8 帧 Q 版 Gemini娘桌宠，含坐姿垂脚、提起摆荡与重力落下物理、实时五小时/周额度气泡，以及冬雪冰封/春樱/夏草/秋叶四季边框与框内飘雪特效。`Cross-Platform · Sidecar + CDP`
 - 🔵 **[AGY Stickers (`agy-stickers`)](https://github.com/Vort3x-k/agy-stickers)** — 纯本地中英双向斗图与表情包 MCP App：AI 0 图片 Token 自动回复并防复读轮换，支持 Alt+E 与打字联想发原速 GIF、整文件夹拖入、合集大图切图、四级去重、快速/精准双档 16 合 1 识图，以及可选 Sidecar+CDP / 可逆 ASAR 增强。`Cross-Platform · MCP App + Hook + Skill`
-- 🔵 **[AGY Hajimi Widget](https://github.com/BOlantha/agy-hajimi-widget)** — 面向 Antigravity 桌面的哈基米娘浮窗挂件：实时额度气泡、逐模型 token 账本、提醒与音效、自定义角色及可拖拽编辑的气泡框。`Windows · Sidecar + CDP UI`
+- 🔵 **[AGY Hajimi Widget](https://github.com/BOlantha/agy-hajimi-widget)** — 面向 Antigravity 桌面的Gemini娘浮窗挂件：实时额度气泡、逐模型 token 账本、提醒与音效、自定义角色及可拖拽编辑的气泡框。`Windows · Sidecar + CDP UI`
 
 ### 界面与交互
 
