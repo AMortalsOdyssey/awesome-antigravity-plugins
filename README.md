@@ -3,7 +3,7 @@
 <img src="assets/banner.svg" width="100%" alt="Awesome Antigravity Plugins — Google Antigravity Sidecars, MCP Apps, HUDs, CLI Statuslines & Skills" />
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-[![Plugins Curated](https://img.shields.io/badge/curated-370%2B%20plugins-f16b36.svg)](#contents)
+[![Plugins Curated](https://img.shields.io/badge/curated-380%2B%20plugins-f16b36.svg)](#contents)
 [![Validate Curated List](https://github.com/biTQ-m/awesome-antigravity-plugins/actions/workflows/validate.yml/badge.svg)](./.github/workflows/validate.yml)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-f59e0b.svg)](./LICENSE)
 
@@ -145,6 +145,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[Token Maxxing](https://github.com/ghostLLC/token-maxxing)** — Local-first MCP App dashboard tracking 0-token 5h/weekly/monthly quotas across Antigravity, Codex, Claude Code, and Kimi, with a 3-mode heatmap, API-equivalent cost donuts, and an optional quota-aware CLI dispatch skill. `Cross-Platform · MCP App + Skill`
 - 🔵 **[GeminiReset](https://www.geminireset.net/)** — Hosted tracker of public Antigravity quota-reset announcements: 19 verified resets, each linked to its original post, with a free keyless JSON API, RSS, iCal and a read-only remote MCP server (`/mcp`). `Web tracker · Remote MCP`
 - 🔵 **[Antigravity Reset Tracker](https://reset-antigravity.com/)** ([Repo](https://github.com/NileDD/antigravity-resets)) — Open-source 5-locale (`EN` / `zh-CN` / `zh-Hant` / `JA` / `KO`) Antigravity global quota reset tracker with verified X Snowflake archives, Banked Reset guide, email/RSS alerts, SVG badge, and keyless CC BY 4.0 JSON API. `Web Tracker · API + Badge`
+- 🟢 **[Antigravity Limit Notifier (`antigravity-limit-notifier`)](https://github.com/yehancha/antigravity-limit-notifier)** — Zero-dependency Python CLI checking `agy usage --json` on an opt-in OS schedule (`launchd`, `systemd --user`, Task Scheduler) against an even-usage safe floor, sending desktop alerts with projected Blocked-by and Safe-to-resume times and smart deduplication. `Cross-Platform · CLI`
 
 ### Live monitors
 

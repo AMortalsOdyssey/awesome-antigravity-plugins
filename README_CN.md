@@ -3,7 +3,7 @@
 <img src="assets/banner.svg" width="100%" alt="Awesome Antigravity Plugins — Google Antigravity 插件、UI Sidecar、MCP App、HUD 与技能精选目录" />
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-[![Plugins Curated](https://img.shields.io/badge/已收录-370%2B%20精选插件-f16b36.svg)](#目录导航)
+[![Plugins Curated](https://img.shields.io/badge/已收录-380%2B%20精选插件-f16b36.svg)](#目录导航)
 [![Validate Curated List](https://github.com/biTQ-m/awesome-antigravity-plugins/actions/workflows/validate.yml/badge.svg)](./.github/workflows/validate.yml)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-f59e0b.svg)](./LICENSE)
 
@@ -145,6 +145,7 @@
 - 🟢 **[Token Maxxing](https://github.com/ghostLLC/token-maxxing)** — 本地优先 MCP App 看板：零 Token 追踪 Antigravity、Codex、Claude Code 与 Kimi 实时额度，提供日/周/月三态热力图、厂商聚合费用环图及可选额度感知 CLI 派单技能。`Cross-Platform · MCP App + Skill`
 - 🔵 **[GeminiReset](https://www.geminireset.net/)** — 托管型 Antigravity 配额重置公告追踪站：19 次已核实重置，均附原帖；提供免费免密钥 JSON API、RSS、iCal 与只读远程 MCP 服务。`Web tracker · Remote MCP`
 - 🔵 **[Antigravity Reset Tracker](https://reset-antigravity.com/zh/)**（[源码仓库](https://github.com/NileDD/antigravity-resets)） — 开源五语（英/简中/繁中/日/韩）Antigravity 全球配额重置追踪站，含 X Snowflake 实锤归档、Banked Reset 指南、邮件/RSS 提醒、动态徽章及免密钥 CC BY 4.0 JSON API。`Web Tracker · API + Badge`
+- 🟢 **[Antigravity Limit Notifier (`antigravity-limit-notifier`)](https://github.com/yehancha/antigravity-limit-notifier)** — 零依赖 Python 命令行工具，通过可选系统原生定时任务（`launchd`、`systemd --user`、任务计划程序）调用 `agy usage --json` 对比均匀消耗安全线，超速时发送含预计耗尽与建议恢复时间的防重桌面通知。`Cross-Platform · CLI`
 
 ### 实时用量监控
 
