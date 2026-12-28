@@ -111,6 +111,7 @@
 - 🟢 **[Gemini Starlight](https://github.com/Wings-030/Antigravity-Gemini-Theme)** — 深浅双色 WCAG AA 星空水彩主题（`CC-BY-NC-SA-4.0`），搭配零注入 60fps Tauri 高清 Q 版双子座猫猫与纯矢量星灵悬浮层（Windows）、AI Hooks 状态联动、双语内置控制中心，并支持一键切回跨平台纯静态 Lite 动态 SVG 模式。`Theme + Sidecar + Hooks`
 - 🔵 **[AGY Lucid Studio](https://github.com/ME262SSER/agy-lucid-studio)** — 零改包运行时 CDP 主题与侧栏插件（Antigravity 2.x 桌面端）：支持本地 HTTP 206 动态视频/图片壁纸、SVG 液态玻璃折射、左下角上下文/速率/配额状态卡与 4 视图 Token 费用监控台。`Theme + Sidecar + Monitor`
 - 🟢 **[AGY Van Gogh Gallery](https://github.com/polohu886/agy-vangogh-themes)** — 10 套基于公有领域梵高博物馆画作的原生 WCAG AA 主题（5 深色 + 5 浅色，含星月夜、盛开的杏花、鸢尾花等），配 1600×900 首页壁纸、中心柔焦羽化聊天背景与 9 阶双轨星光 chatColumn SVG，零脚本零 CDP。`Theme Plugin · MIT`
+- 🟢 **[Antigravity MC Theme](https://github.com/ballShell/antigravity-mc-theme)** — 会动的方块世界像素主题，含主世界、下界、末地、溶洞、远古城市五个场景，每次打开随机切换，界面与代码配色同步变化，主世界天空跟随北京时间；支持浅色与深色，不注入。`macOS · Theme + Sidecar · MIT`
 
 ### 中文汉化
 
