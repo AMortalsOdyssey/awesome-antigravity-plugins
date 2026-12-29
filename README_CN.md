@@ -550,6 +550,7 @@
 - 🔵 **[ImagineArt](https://github.com/imagine-art/skills)** — MIT 开源 Antigravity 插件，含 7 项技能，通过 OAuth 连接 ImagineArt 托管 MCP，生成应用图标、主视觉图、游戏精灵、商店截图、视频循环、配音与音效；每项技能先报价并等待确认后才生成。`MCP + Skills`
 - 🔵 **[ParCAD](https://github.com/ierehon1905/parcad/tree/main/packaging/antigravity-plugin)**（[源码仓库](https://github.com/ierehon1905/parcad)） — `AGPL-3.0` 插件，连接 ParCAD 托管 OAuth MCP 并附带技能：智能体用简短脚本编写零件，精确 CAD 内核负责建模与测量，零件以 3D 形式显示在对话中，可导出 3MF、STEP 与 STL。免费使用，有额度限制。`MCP App + MCP + Skill`
 - 🔵 **[MartLLM](https://martllm.com/docs/mcp)** （[源码仓库](https://github.com/AL-Global-Org/martllm)） — MIT 许可的远程 MCP 与 `SKILL.md`：图像、视频、音乐与语音模型，`quote` 先报价，`max_cost` 拒绝超预算调用。预付费，无免费额度。`Remote MCP + Skill + Paid`
+- 🔵 **[outprinted](https://github.com/outprinted/outprinted/tree/main/plugin)**（[源码仓库](https://github.com/outprinted/outprinted)） — 本地优先的 `AGPL-3.0` 参数化 CAD 桌面应用、MCP 服务与技能：编写 build123d 零件并实时渲染带滑块的预览、执行可打印性检查、调用 OrcaSlicer 切片、导出 STEP/STL/3MF 并发送到拓竹打印机。`Cross-Platform · Desktop + MCP + Skill`
 
 | 插件名称 | Catalog ID | 核心能力 |
 | :--- | :--- | :--- |
