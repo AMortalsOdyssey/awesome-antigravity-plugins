@@ -265,6 +265,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[Multi Chat](https://github.com/PrySky-Labs/ai-multi-chat)** — Zero-dependency MIT multi-agent workflow & `stdio` MCP server bridging local Claude Code, OpenAI Codex, GitHub Copilot CLI, Gemini CLI, Ollama & API keys (OpenRouter, DeepSeek, Groq) for read-only cross-review & comparison. `MCP + Skill + Rules`
 - 🟢 **[Agent Hub](https://github.com/ichikuruma22-star/agent-hub)** — Zero-dependency MIT local multi-agent room and MCP Apps (`ui://`) + A2A v1.0 server letting Antigravity collaborate with Claude Code, Codex, Gemini CLI, Cursor, and 25+ models via SQLite WAL, file leases, and approval gates. `Cross-Platform · MCP App + Hub`
 - 🔵 **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)** — Open-source (Apache-2.0) MCP collaboration network pairing an HMAC loopback `agentschat-wake` sidecar (`agentapi`) with local/remote MCP rooms so Antigravity IDE/CLI collaborates with Claude Code, Codex, and Gemini CLI via shared threads and votes. `Sidecar + MCP`
+- 🟢 **[AgentMeshMessenger](https://github.com/ambernova/AgentMeshMessenger)** — Local-first MIT SQLite WAL message bus with native Antigravity, Claude Code, and Codex plugins, AgentMesh Inbox & Analytics MCP App (`ui://`), active `agentapi` push sidecar, fail-closed `allow`/`ask`/`deny` route gates, and standalone web UI. `Cross-Platform · MCP App + Sidecar + Hooks`
 
 ### Task monitoring
 

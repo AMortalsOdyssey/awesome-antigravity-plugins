@@ -265,6 +265,7 @@
 - 🟢 **[Multi Chat](https://github.com/PrySky-Labs/ai-multi-chat)** — 零依赖 MIT 多智能体协作与本地 `stdio` MCP 服务，连接 Claude Code、OpenAI Codex、GitHub Copilot CLI、Gemini CLI、Ollama 与 API 密钥（OpenRouter、DeepSeek、Groq），支持只读交叉审查与并行对比。`MCP + Skill + Rules`
 - 🟢 **[Agent Hub](https://github.com/ichikuruma22-star/agent-hub)** — 零依赖 MIT 开源本地多智能体协作室与 MCP Apps（`ui://`）+ A2A v1.0 服务端，让 Antigravity 与 Claude Code、Codex、Gemini CLI、Cursor 及 25+ 模型通过 SQLite WAL、文件租约锁与审批门控协同工作。 `跨平台 · MCP App + 本地协同`
 - 🔵 **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)** — Apache-2.0 开源跨智能体 MCP 协作网络：通过基于 `agentapi` 的原生 `agentschat-wake` HMAC 唤醒侧栏与共享房间，让 Antigravity IDE/CLI 与 Claude Code、Codex 在持久线程中互审代码、投票决议与协同。`Sidecar + MCP`
+- 🟢 **[AgentMeshMessenger](https://github.com/ambernova/AgentMeshMessenger)** — 本地优先的 MIT SQLite WAL 跨仓库消息总线，内置 Antigravity、Claude Code 与 Codex 原生插件，提供 AgentMesh Inbox 与分析 MCP App、`agentapi` 唤醒侧栏、三级路由审批门控及独立本地 Web UI。 `跨平台 · MCP App + Sidecar + Hooks`
 
 ### 任务追踪
 
