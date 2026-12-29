@@ -3,7 +3,7 @@
 <img src="assets/banner.svg" width="100%" alt="Awesome Antigravity Plugins — Google Antigravity 插件、UI Sidecar、MCP App、HUD 与技能精选目录" />
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-[![Plugins Curated](https://img.shields.io/badge/已收录-380%2B%20精选插件-f16b36.svg)](#目录导航)
+[![Plugins Curated](https://img.shields.io/badge/已收录-390%2B%20精选插件-f16b36.svg)](#目录导航)
 [![Validate Curated List](https://github.com/biTQ-m/awesome-antigravity-plugins/actions/workflows/validate.yml/badge.svg)](./.github/workflows/validate.yml)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-f59e0b.svg)](./LICENSE)
 
@@ -60,6 +60,7 @@
 - 🟢 **[Split Workbench (`antigravity-split-workbench`)](https://github.com/RZRZ-Q/antigravity-split-workbench)** — 智能 BSP 自动分屏的右侧辅助栏工作台，同屏组合文件浏览器、本地网页实时预览、交互式 Python PTY 终端与会话产物，支持分屏主题色与划词引用发回对话。`macOS / Linux · Aux Pane Sidecar`
 - 🟢 **[Finder Explorer (`finder-explorer`)](https://github.com/jinxingtaire/finder-explorer)** — 零外部依赖的 macOS 原生 MCP App 插件，提供对话内联文件卡片与右侧 `aux_pane` 目录浏览器，支持双击调用访达（`open -R`）定位工作区或 `.gemini` 产物文件。`macOS · MCP App + Rules`
 - 🟢 **[Workspace Hub (`workspace-hub`)](https://github.com/ruting2819/workspace-hub)** — 纯本地运行的 MCP App 看板：支持多项目聚焦流图、时间泳道、三轨前情回溯地铁图、Token 体积树图与跨项目文件盒，含默认 `SessionStart` 自动命名钩子（文件定位与休息弹窗仅限 Windows）。`Cross-Platform · MCP App + MCP + Hooks`
+- 🔵 **[Alook](https://github.com/alookai/alook)** — `Apache-2.0` 开源多人团队协作聊天工作台，将本地 Antigravity（`agy`）、Claude Code、Codex 与 OpenCode 接入共享频道，支持桌面、Web 与移动端协同操控且零模型加价。`Cross-Platform · Desktop App + Daemon`
 - 🔵 **[agy-open-with](https://github.com/Carsonn-Liu/agy_open_with)** — 零依赖无头 Sidecar CDP 桥接插件（随 Antigravity 同生同灭、无需外部 Node），为文件链接右键与右侧栏 `⋮` 菜单追加系统已注册外部应用（真实图标、默认标记、系统选择器），内置可选 CDP 启动助手且拒绝启动可执行文件。`macOS · Sidecar + Desktop UI`
 
 ### 语音与提醒

@@ -3,7 +3,7 @@
 <img src="assets/banner.svg" width="100%" alt="Awesome Antigravity Plugins — Google Antigravity Sidecars, MCP Apps, HUDs, CLI Statuslines & Skills" />
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-[![Plugins Curated](https://img.shields.io/badge/curated-380%2B%20plugins-f16b36.svg)](#contents)
+[![Plugins Curated](https://img.shields.io/badge/curated-390%2B%20plugins-f16b36.svg)](#contents)
 [![Validate Curated List](https://github.com/biTQ-m/awesome-antigravity-plugins/actions/workflows/validate.yml/badge.svg)](./.github/workflows/validate.yml)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-f59e0b.svg)](./LICENSE)
 
@@ -60,6 +60,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[Split Workbench (`antigravity-split-workbench`)](https://github.com/RZRZ-Q/antigravity-split-workbench)** — Smart BSP auto-splitting Auxiliary Pane workbench uniting workspace files, live localhost/HTML previews, interactive Python PTY terminals, and session artifacts with per-pane colors and Quote-to-chat actions. `macOS / Linux · Aux Pane Sidecar`
 - 🟢 **[Finder Explorer (`finder-explorer`)](https://github.com/jinxingtaire/finder-explorer)** — Zero-dependency macOS MCP App plugin rendering interactive inline file cards and an `aux_pane` directory browser that reveals workspace or `.gemini` artifact files directly in Finder (`open -R`) on double-click. `macOS · MCP App + Rules`
 - 🟢 **[Workspace Hub (`workspace-hub`)](https://github.com/ruting2819/workspace-hub)** — Local-first MCP App dashboard for multi-project focus flow trees, timeline swimlanes, 3-track catch-up subway maps, token treemaps, and cross-project file box, with an auto-title `SessionStart` hook (file reveal & break popup are Windows-only). `Cross-Platform · MCP App + MCP + Hooks`
+- 🔵 **[Alook](https://github.com/alookai/alook)** — Open-source (`Apache-2.0`) multiplayer team chat workspace connecting local Antigravity (`agy`), Claude Code, Codex, and OpenCode agents into shared channels with desktop, web, and mobile steering and zero model markup. `Cross-Platform · Desktop App + Daemon`
 - 🔵 **[agy-open-with](https://github.com/Carsonn-Liu/agy_open_with)** — Zero-dependency headless sidecar CDP bridge (exits with Antigravity; no external Node) adding OS-registered apps (icons, default badge, system picker) to file right-click and side-pane `⋮` menus, with opt-in CDP launcher helper; refuses executables. `macOS · Sidecar + Desktop UI`
 
 ### Voice & alerts
