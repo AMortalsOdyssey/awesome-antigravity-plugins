@@ -742,6 +742,7 @@
 - 🔵 **[agy-accounts](https://github.com/saumiktewari/antigravity-multi-account)** — 单文件 Rust CLI，在 macOS 与 Linux 上切换 Antigravity CLI 账号，显示各账号套餐与 `5h`/每周配额，支持按配额轮换，凭据保存在系统钥匙串。`Rust CLI`
 - 🔵 **[agy-switcher](https://github.com/ParsifalC/agy-switcher)** — 面向 Google Antigravity Desktop 2.x 的纯本地 Swift CLI 多账号切换工具（macOS / Windows），零网络请求、无号池不分发，支持无损添号（不吊销旧 Token）、系统钥匙串/DPAPI 加密、事务自动回滚及跨设备加密迁移。`Swift CLI`
 - 🔵 **[agy-gateway](https://github.com/sobamemil/agy-gateway)** — 本地多账号网关与 ACP 多路复用器，封装未修改的官方 `agy` CLI，支持按账号隔离主目录、会话中自动配额故障转移、临期窗口自动路由、粘性提示缓存、OpenAI `/v1` 接口及英/韩双语 Web 控制台。`Node.js · ACP + CLI Gateway`
+- 🔵 **[Antigravity Quick Switcher](https://github.com/itsatnorz/antigravity-quick-switcher)** — 原生 C++20/Win32 Windows 应用，一键切换 Antigravity 账号，实时查看配额与重置时间，自动推荐最佳账号并生成交接提示，支持备份与回滚。完全离线，波斯语 RTL 与英文界面。`Windows · 桌面应用 + IDE 扩展`
 
 ### 安装与环境隔离
 
