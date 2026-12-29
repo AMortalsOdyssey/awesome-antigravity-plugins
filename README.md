@@ -113,6 +113,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[AGY Lucid Studio](https://github.com/ME262SSER/agy-lucid-studio)** — Zero-patch runtime CDP theme and sidecar plugin for Antigravity 2.x Desktop with local HTTP 206 video/image wallpapers, SVG Liquid Glass refraction, context/speed/quota dock, and 4-view Token & cost monitor. `Theme + Sidecar + Monitor`
 - 🟢 **[AGY Van Gogh Gallery](https://github.com/polohu886/agy-vangogh-themes)** — Ten native WCAG AA themes (5 Dark + 5 Light) from public-domain Vincent van Gogh museum paintings with 1600×900 Home wallpapers, center-feathered Chat backdrops, and 9-stop double-rail starlight chatColumn SVGs (zero scripts or CDP). `Theme Plugin · MIT`
 - 🟢 **[Antigravity MC Theme](https://github.com/ballShell/antigravity-mc-theme)** — Animated pixel-art light and dark theme with five Minecraft-inspired scenes. Each app launch picks a random scene and matching UI and syntax colors; the Overworld sky follows Beijing time. No injection. `macOS · Theme + Sidecar · MIT`
+- 🟢 **[Cosmic Horizons](https://github.com/javamercy/antigravity-themes)** — Paired Dark and Light native WCAG AA cosmic UI themes with custom Home and Chat WebP backdrops, Strong contrast tokens, and a selective theme installer. `Theme Plugin · MIT`
 
 ### Chinese localization
 
