@@ -725,6 +725,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔴 **[Antigravity Skills Engine](https://github.com/buiquangvu235/antigravity-skills-engine)** — Structured multi-track skill collection for autonomous software engineering workflows. `Skill Suite`
 - 🟢 **[Wondel.ai Skills](https://github.com/wondelai/skills)** — Ten MIT-licensed plugins with 67 skills that apply methods from well-known business, design and engineering books to your own product. No scripts, hooks or MCP servers. `Cross-Platform · 10 Plugins + 67 Skills`
 - 🟢 **[Awesome CLI for Agents](https://github.com/PerrinYong/awesome-cli-for-agents)** — CC0-1.0 Agent Skill (`cli-for-agents`), searchable web directory, and `llms.txt` catalog of 94 verified `--json`, non-interactive, token-lean CLI tools and headless micro-engines across 9 engineering workflows. `Cross-Platform · Skill + Web Directory`
+- 🟢 **[ai-ops-kit](https://github.com/imryanos/ai-ops-kit)** — MIT collection of 5 standalone Markdown skills and 2 operational checklists for adversarial code review, zero-bloat verification, lossless prompt trimming, clean session handoffs, and HTML/SVG editorial cards. `Cross-Platform · 5 Skills + 2 Templates`
 
 ---
 
