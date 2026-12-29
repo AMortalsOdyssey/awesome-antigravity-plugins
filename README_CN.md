@@ -210,6 +210,7 @@
 - 🟢 **[Session Title](https://github.com/Daytimeflow/agy-session-title)** — Google Antigravity 会话结构化自动命名插件，支持零配置与后台异步双模式、手改标题自动上锁，以及中英双语 MCP App 面板实现历史批量预览、5 步回退与一键撤销。`macOS · Linux · Windows · MCP App + Hooks + Skill + Rules`
 - 🟢 **[Anti-Power](https://github.com/mikessslxxx/anti-power)** — 本地会话浏览与清理工具，支持集中查看并按需清理 Antigravity 桌面端与 `agy` CLI 的历史对话数据。`CLI / Session Utility`
 - 🟢 **[Chat to Image (`chat-share-image`)](https://github.com/anbs01/antigravity-chat-share-image)** — 将本地 Antigravity 会话导出为 750px 暗黑/明亮双模高清长图卡片，支持代码语法高亮、4000px 自动分页切片、剪贴板直写与纯本地零 Token 渲染。`Cross-Platform · Aux Pane Sidecar`
+- 🟢 **[Auto Archive Conversations (`antigravity-auto-archive`)](https://github.com/ZhangJiShun/antigravity-auto-archive)** — 零依赖、零额度的定时归档插件：支持自定义时长（`7d`/`14d`/`2w`/`never`），按最后打开时间判定，默认保护置顶、星标、未读与运行中会话，并提供预览和按批次撤销。`Cross-Platform · Sidecar + Skill`
 
 ### 提示词管理
 
