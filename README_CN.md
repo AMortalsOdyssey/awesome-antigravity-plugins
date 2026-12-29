@@ -111,6 +111,7 @@
 - 🟢 **[Gemini Starlight](https://github.com/Wings-030/Antigravity-Gemini-Theme)** — 深浅双色 WCAG AA 星空水彩主题（`CC-BY-NC-SA-4.0`），搭配零注入 60fps Tauri 高清 Q 版双子座猫猫与纯矢量星灵悬浮层（Windows）、AI Hooks 状态联动、双语内置控制中心，并支持一键切回跨平台纯静态 Lite 动态 SVG 模式。`Theme + Sidecar + Hooks`
 - 🔵 **[AGY Lucid Studio](https://github.com/ME262SSER/agy-lucid-studio)** — 零改包运行时 CDP 主题与侧栏插件（Antigravity 2.x 桌面端）：支持本地 HTTP 206 动态视频/图片壁纸、SVG 液态玻璃折射、左下角上下文/速率/配额状态卡与 4 视图 Token 费用监控台。`Theme + Sidecar + Monitor`
 - 🟢 **[AGY Van Gogh Gallery](https://github.com/polohu886/agy-vangogh-themes)** — 10 套基于公有领域梵高博物馆画作的原生 WCAG AA 主题（5 深色 + 5 浅色，含星月夜、盛开的杏花、鸢尾花等），配 1600×900 首页壁纸、中心柔焦羽化聊天背景与 9 阶双轨星光 chatColumn SVG，零脚本零 CDP。`Theme Plugin · MIT`
+- 🔵 **[Hakiaura](https://github.com/ffainy/Hakiaura)** — 通过本地 CDP 注入实现的多主题磨砂玻璃界面套件：内置深浅双主题预设、排版引擎、元素周期表选模器、像素哈基米桌宠与 WebGL2 互动首页舞台。`Desktop · Theme + Sidecar + HUD`
 
 ### 中文汉化
 
@@ -168,6 +169,7 @@
 - 🟢 **[AGY Context (`ahmetdotsh`)](https://github.com/ahmetdotsh/agy-context)** — 原生 Sidecar 插件，用于查看实时上下文窗口构成、Prompt 缓存效率与单轮 Token 明细。`Aux Pane Sidecar`
 - 🟢 **[Antigravity Desktop Context](https://github.com/dimitr-io/antigravity-desktop-context)** — 面向 Antigravity 2.0 桌面端的实时 `/context` 侧边栏透视面板。`Aux Pane Sidecar`
 - 🟢 **[Antigravity Context Intelligence](https://github.com/souhhcong/antigravity-context-intelligence)** — 本地上下文窗口监控：10 类 Token 拆分、缓存命中率与未命中原因、自学习压缩阈值、会话成本与配额、4 标签页 `agy` TUI，以及可选护栏 Hooks，默认遥测零额外 LLM Token。`Aux Pane Sidecar + CLI statusLine + IDE Extension`
+- 🟢 **[Hakiprism](https://github.com/ffainy/Hakiprism)** — 零 CDP 上下文棱镜与诊断插件：提供 Token 与缓存拆解、提示词预算审计、时间线、文件与命令活动、多代理舰队视图、内联 `/prism` MCP App 与 CLI 状态栏。`Sidecar + MCP App + Skill + CLI statusLine`
 
 ### Token 成本与缓存
 
@@ -221,6 +223,7 @@
 - 🟢 **[memhole](https://github.com/nanafy/memhole)** — 本地 SQLite 跨 Agent 记忆插件（`Apache-2.0`），以 EmbeddingGemma + FTS5 检索 Antigravity、Claude Code、Codex 等原始对话（LongMemEval-S 97.4%），零 API Key，含 `mem ✓` 状态栏。`MCP + Hooks + Skills + Statusline`
 - 🔵 **[AntiGravity Features (Toolkit)](https://github.com/WiseYaroslav28/antigravity-features-v2)** — 100% 本地 MIT 跨平台套件：4 层对话记忆（SQLite FTS5、关联图、离线 ONNX）、BYOK `gemini-decision-1` 零输出 Token MCP、12 语言界面（含简繁中文）、Context X-Ray、书签、`/guide` 与 Wrapped 导出。`Desktop UI + MCP + Skills`
 - 🔵 **[RAMen](https://github.com/MatthewLeibel/ramen-mcp)** — 通过远程 MCP 服务器让 Antigravity、Gemini CLI、Claude、ChatGPT 与 Cursor 共用一份带日期的记忆，长对话可保存后在另一应用中继续。插件 `MIT` 开源，托管服务闭源，需免费密钥。`Cross-Platform · MCP + Skill`
+- 🟢 **[Hakimem](https://github.com/ffainy/Hakimem)** — 原生跨工作区记忆插件：双层隔离 SQLite 记忆库、七层记忆分类、首轮快照与关键词命中注入、自动反思提醒及三轮 `/dream` 整理。`MCP + Hooks + Rules + Skills`
 
 ### 加速与上下文压缩
 
