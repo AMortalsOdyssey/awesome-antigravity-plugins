@@ -200,6 +200,7 @@
 ### 会话管理与导出
 
 - 🔵 **[Agy Bookmarks (`agy-bookmarks`)](https://github.com/LNPANDY/agy-bookmarks)** — 零外部依赖的会话内消息书签与跨长历史跳转插件：支持为提问或回复添加备注与五色标签，内置分片加载与防漂移滚动锁，实时同步悬浮抽屉与右侧辅助栏并支持导出 Markdown/JSON。`Aux Pane Sidecar + Desktop UI`
+- 🟢 **[Chat Bookmarks (`chat-bookmarks`)](https://github.com/sailsing/chat-bookmarks)** — 纯本地对话书签 MCP App：按项目归类可调宽三栏侧边栏、划词右键/悬浮条五色标记、`/mark` 主对话联动、柔和左右气泡与一键闪烁跳转，支持中英切换及 Markdown 导出。`Cross-Platform · MCP App + Skill`
 - 🟢 **[Antigravity Conversation Renamer MCP](https://github.com/falconchen/antigravity-conversation-renamer-mcp)** — 基于 `node:sqlite` 的本地 MCP 服务（含 `/rename` Skill 与话题偏离自动更新 Rule），免重启在 `.pbtxt`、SQLite FTS5 与 Protobuf 缓存间原子同步重命名会话标题。`MCP + Skill + Rules`
 - 🟢 **[Session Title](https://github.com/Daytimeflow/agy-session-title)** — Google Antigravity 会话结构化自动命名插件，支持零配置与后台异步双模式、手改标题自动上锁，以及中英双语 MCP App 面板实现历史批量预览、5 步回退与一键撤销。`macOS · Linux · Windows · MCP App + Hooks + Skill + Rules`
 - 🟢 **[Anti-Power](https://github.com/mikessslxxx/anti-power)** — 本地会话浏览与清理工具，支持集中查看并按需清理 Antigravity 桌面端与 `agy` CLI 的历史对话数据。`CLI / Session Utility`
