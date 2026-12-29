@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="$lang">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>$title</title>
+  <meta name="description" content="$description">
+  <meta name="google-site-verification" content="$verification">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="$canonical">
+  $analytics
+  <link rel="alternate" hreflang="en" href="$base/$path">
+  <link rel="alternate" hreflang="zh-CN" href="$base/zh/$path">
+  <link rel="alternate" hreflang="x-default" href="$base/$path">
+  <link rel="icon" href="${prefix}favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Awesome Antigravity Plugins">
+  <meta property="og:title" content="$title">
+  <meta property="og:description" content="$description">
+  <meta property="og:url" content="$canonical">
+  <meta property="og:image" content="$image">
+  <meta property="og:locale" content="$locale">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="$title">
+  <meta name="twitter:description" content="$description">
+  <meta name="twitter:image" content="$image">
+  <link rel="preload" as="font" type="font/woff2" href="${prefix}assets/geist-latin.woff2" crossorigin>
+  <link rel="stylesheet" href="${prefix}assets/directory.css?v=$css_version">
+  <link rel="stylesheet" href="${prefix}assets/discover.css?v=$discover_version">
+  $scripts
+  <script type="application/ld+json">$schema</script>
+</head>
+<body data-assets="${prefix}assets/" data-root="$prefix">
+  $icons
+  <header id="hero-window">
+    <nav class="wrap" aria-label="{{Main|主导航}}">
+      <a class="brand" href="$home"><img src="${prefix}favicon.svg" width="32" height="32" alt="">Awesome Antigravity</a>
+      <div class="links" id="links">
+        <a class="$directory_class" href="${home}#finder-window">{{Directory|插件目录}}</a>
+        <a class="$collections_class" href="${home}collections/">{{Collections|专题合集}}</a>
+        <a href="${home}#quickstart-window">{{Install guide|安装指南}}</a>
+        <a href="${home}#security-banner">{{Trust levels|权限分级}}</a>
+        <a class="compact-link" href="$repo" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="compact-link" href="$repo/issues/new?template=submit-plugin.yml" target="_blank" rel="noopener">{{Submit plugin|提交插件}} ↗</a>
+      </div>
+      <a class="github" href="$repo" target="_blank" rel="noopener" aria-label="GitHub">
+        <svg class="icon" aria-hidden="true"><use href="#github"/></svg><span>GitHub</span>
+      </a>
+      <a id="language" href="$language" lang="{{zh-CN|en}}">
+        <svg class="icon" aria-hidden="true"><use href="#globe"/></svg>{{中文|EN}}
+      </a>
+      <a class="submit" href="$repo/issues/new?template=submit-plugin.yml" target="_blank" rel="noopener">
+        <svg class="icon" aria-hidden="true"><use href="#plus"/></svg>{{Submit plugin|提交插件}}
+      </a>
+      <button class="menu enhanced" aria-label="{{Menu|菜单}}" aria-expanded="false" aria-controls="links">
+        <svg class="icon" aria-hidden="true"><use href="#menu"/></svg>
+      </button>
+    </nav>
+  </header>
+  <main>
+    $content
+  </main>
+  <footer class="wrap">
+    <span>Awesome Antigravity Plugins · CC0</span>
+    <a href="$repo/blob/main/CONTRIBUTING.md">{{Contributing|贡献指南}} ↗</a>
+    <a href="#hero-window">{{Back to top|回到顶部}} ↑</a>
+  </footer>
+  <dialog aria-labelledby="dialog-title">
+    <button class="close" aria-label="{{Close|关闭}}"><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button>
+    <div class="body"></div>
+  </dialog>
+  <template id="readme">
+    <section class="readme">
+      <div class="readme-bar">
+        <button class="show-gallery" aria-pressed="false" hidden>{{Screenshots|效果图}}</button>
+        <button class="show-readme" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="#book"/></svg>README</button>
+        <a class="release-link" target="_blank" rel="noopener">{{Releases|版本}} ↗</a>
+        <small hidden>{{Last push|最近推送}} <time></time></small>
+      </div>
+      <div class="gallery" hidden>
+        <div class="stage">
+          <button class="back" aria-label="{{Previous screenshot|上一张}}">‹</button>
+          <button class="picture" aria-label="{{Enlarge screenshot|放大截图}}"><img alt=""></button>
+          <button class="forward" aria-label="{{Next screenshot|下一张}}">›</button>
+        </div>
+        <div class="thumbnails"></div>
+      </div>
+      <p role="status">{{Loading README…|正在加载 README…}}</p>
+      <iframe title="{{Repository README|仓库 README}}" sandbox="allow-popups allow-popups-to-escape-sandbox"
+              referrerpolicy="no-referrer" hidden></iframe>
+    </section>
+  </template>
+  <dialog id="lightbox" aria-label="{{Screenshot preview|截图预览}}">
+    <button class="exit" aria-label="{{Close preview|关闭预览}}"><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button>
+    <button class="back" aria-label="{{Previous screenshot|上一张}}">‹</button>
+    <img alt="">
+    <button class="forward" aria-label="{{Next screenshot|下一张}}">›</button>
+  </dialog>
+  <template id="repo-numbers">
+    <div class="repo-numbers">
+      <div><span class="stars"></span>Stars</div>
+      <div><span class="forks"><svg class="icon" aria-hidden="true"><use href="#fork"/></svg></span>Forks</div>
+      <div><span class="hot"></span>{{Heat|热度}}</div>
+    </div>
+  </template>
+  <template id="copy-actions">
+    <div class="copy-actions">
+      <button class="show-command" aria-controls="command" aria-expanded="false"
+              aria-label="{{Show clone command|查看克隆命令}}" title="{{Show clone command|查看克隆命令}}">
+        <svg class="icon" aria-hidden="true"><use href="#down"/></svg>
+      </button>
+    </div>
+  </template>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>

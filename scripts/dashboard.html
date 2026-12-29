@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Awesome Antigravity · 访问分析</title>
+  <style>
+    @font-face { font-family: Geist; src: url(../site/geist-latin.woff2) }
+    * { box-sizing: border-box }
+    body { margin: auto; width: min(94%,1100px); padding-block: 42px; background: #f7f9fc; color: #131f36;
+      font: 15px/1.65 Geist, "PingFang SC", sans-serif; font-variant-numeric: tabular-nums }
+    header, section { display: flex; gap: 16px; align-items: center }
+    header { justify-content: space-between; flex-wrap: wrap; margin-bottom: 24px }
+    header div { display: flex; align-items: center; gap: 12px }
+    h1, h2, p { margin: 0 }
+    h1 { font-size: 26px; letter-spacing: -.02em }
+    h2 { font-size: 17px; margin-bottom: 14px }
+    p, small { color: #52617a }
+    aside, article { border-radius: 16px; border: 1px solid #dfe5ee; background: white; padding: 22px; margin-bottom: 16px; overflow: auto }
+    aside { background: #eaf1ff; color: #1f469e; overflow-wrap: anywhere }
+    code { font-size: 13px }
+    section { align-items: stretch }
+    section article { flex: 1 }
+    strong { display: block; font-size: 32px }
+    table { width: 100%; border-collapse: collapse; text-align: right; font-size: 14px }
+    th, td { border-bottom: 1px solid #eef1f7; padding: 9px; white-space: nowrap }
+    th { font-weight: 500; text-align: left }
+    th:not(:first-child) { text-align: right }
+    thead { color: #52617a; background: #f7f9fc }
+    .bars { height: 186px; display: flex; align-items: end; border-bottom: 1px solid #dfe5ee; gap: 4px; margin-bottom: 32px }
+    .bars > p { margin: auto }
+    .bars div { flex: 1; position: relative; height: 100% }
+    .bars div:hover, .bars div:focus { background: #edf3ff }
+    .bars i, .bars b { position: absolute; bottom: 0; width: 100%; background: #aecaff; border-radius: 4px 4px 0 0 }
+    .bars b { background: #2856d9; width: 54%; left: 23% }
+    .bars small { position: absolute; top: 100%; padding-top: 6px; font-size: 11px }
+    .bars div:not(:nth-child(4n+1)) small { display: none }
+    @media (max-width: 730px) { section { display: grid; gap: 0 } .metrics { grid-template-columns: repeat(2,1fr); column-gap: 10px }
+      h1 { font-size: 21px } article { padding: 15px } .bars { gap: 1px } }
+  </style>
+</head>
+<body>
+  <header>
+    <div><img src="../site/favicon.svg" width="34" alt=""><h1>Awesome Antigravity · 访问分析</h1></div>
+    <p>过去 30 个完整自然日 · 生成于 $generated</p>
+  </header>
+  <aside $state>等待接入 GA4。在 Pages 配置 <code>GA_MEASUREMENT_ID</code> 并注册事件维度 <code>plugin_slug</code>。
+    在本机设置 <code>GA_PROPERTY_ID</code> 和只读令牌 <code>GA_ACCESS_TOKEN</code> 后运行 <code>python3 scripts/analytics.py</code>。</aside>
+  <section class="metrics">
+    <article>独立访客 UV<strong>$uv</strong></article>
+    <article>浏览量 PV<strong>$pv</strong></article>
+    <article>复制命令或市场 ID<strong>$copies</strong></article>
+    <article>第 7 天回访率<strong>$retention</strong><small>8 至 14 天前首次访问的用户</small></article>
+  </section>
+  <article><h2>每日访问量　<span style="color:#2856d9">● UV</span>　<span style="color:#6380af">● PV</span></h2>
+    <div class="bars">$bars</div></article>
+  <article><h2>插件互动</h2>
+    <table><thead><tr><th>插件</th><th>查看详情</th><th>复制安装</th><th>跳转仓库</th><th>收藏</th></tr></thead>
+      <tbody>$plugins</tbody></table></article>
+  <section>
+    <article><h2>搜索词 Top 20</h2><table><tbody>$searches</tbody></table></article>
+    <article><h2>无结果搜索 Top 20</h2><table><tbody>$gaps</tbody></table></article>
+  </section>
+</body>
+</html>

@@ -163,6 +163,21 @@ select { appearance: none; padding: 0 31px 0 36px; height: 100%; field-sizing: c
 #groups button:hover { background: #ebeff6 }
 #groups button[aria-pressed=true] { color: var(--blue); background: var(--tint); font-weight: 630 }
 #groups button[aria-pressed=true] small { color: inherit }
+.sort-row, .sort, .sort button, .metadata, .metadata span, .tier {
+  display: flex; align-items: center;
+}
+.sort-row { justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 16px }
+.sort { gap: 18px }
+.sort button {
+  gap: 5px; padding: 5px 0 7px; font-size: 14px; font-weight: 550; color: var(--muted);
+  border-bottom: 2px solid transparent;
+}
+.sort button:hover, .sort button[aria-pressed=true] { color: var(--blue) }
+.sort button[aria-pressed=true] { border-color: currentColor }
+.sort .icon { width: 16px; height: 16px }
+#sort-info { color: var(--muted); font-size: 12px }
+#sort-info a { color: var(--blue) }
+#sort-info a:hover { text-decoration: underline }
 
 /* Plugin cards */
 .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px }
@@ -180,6 +195,8 @@ select { appearance: none; padding: 0 31px 0 36px; height: 100%; field-sizing: c
 }
 .card-head { display: flex; gap: 12px; align-items: center; min-width: 0 }
 .card-head > div { min-width: 0 }
+.cards .card-head { position: relative }
+.ready .cards h3 { padding-right: 30px }
 /* Each 16px icon in the strip renders at double size. */
 .pixel {
   display: grid; place-items: center; flex: none; width: 46px; height: 46px; border-radius: 12px;
@@ -214,8 +231,15 @@ select { appearance: none; padding: 0 31px 0 36px; height: 100%; field-sizing: c
 .pixel-key        { --tile: 23; background: #fff3d5 }
 h3 { font-size: 17px; font-weight: 680; line-height: 1.28; letter-spacing: -.027em }
 .details:hover { color: var(--blue) }
-.author { display: block; color: var(--muted); font-size: 13px; margin-top: 3px }
-.save { flex: none; align-self: flex-start; margin: -5px -7px 0 auto; color: #79879a }
+.metadata { flex-wrap: wrap; gap: 3px 10px; margin-top: 4px; color: var(--muted); font-size: 13px }
+.metadata span { gap: 4px }
+.cards .metadata { flex-wrap: nowrap; gap: 7px }
+.cards .metadata .author { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+.metadata .icon { width: 15px; height: 15px }
+.stars, .hot { flex: none; color: var(--body); font-weight: 550; font-size: 12px; font-variant-numeric: tabular-nums }
+.stars .icon { color: #b97a0c; fill: #ffda70 }
+.hot .icon { color: #cf5129; fill: #ffdbc3 }
+.save { position: absolute; top: -7px; right: -7px; color: #79879a }
 .save .icon { width: 19px; height: 19px }
 .save[aria-pressed=true] .icon { fill: var(--blue); color: var(--blue) }
 .description { margin: 15px 0; font-size: 14px; line-height: 1.6; color: var(--body) }
@@ -245,7 +269,7 @@ h3 { font-size: 17px; font-weight: 680; line-height: 1.28; letter-spacing: -.027
 .card-bottom { display: flex; align-items: center; gap: 10px; border-top: 1px solid #edf0f5; padding-top: 8px }
 .card-bottom a { display: inline-flex; align-items: center; font-size: 13px; gap: 4px; font-weight: 550; color: var(--body) }
 .card-bottom .icon { width: 16px; height: 16px }
-.card-bottom .tier { color: #0b8059; margin-right: auto; font-size: 12.5px; gap: 5px }
+.card-bottom .tier, .metadata .tier { color: #0b8059; margin-right: auto; font-size: 12.5px; gap: 5px }
 .tier .icon { stroke-width: 2 }
 [data-tier=official] .tier { color: #225eca }
 [data-tier=extended] .tier { color: #6842bf }
@@ -280,17 +304,97 @@ dialog {
   background: white; border: 0; padding: 0; width: min(560px, 92%); max-height: 85dvh;
   border-radius: 18px; color: inherit; box-shadow: 0 20px 70px #14284938;
 }
-dialog::backdrop { background: #0b1a354f; backdrop-filter: blur(4px) }
-.close { position: absolute; top: 16px; right: 16px; background: var(--page); font-size: 23px; line-height: 1 }
-dialog .card, .guide { padding: 30px; border: none; box-shadow: none }
-dialog .card-head, .guide h2 { padding-right: 32px }
-dialog h3 { font-size: 22px }
-dialog .description { font-size: 15px; line-height: 1.7 }
+dialog::backdrop { background: #101f3e69; backdrop-filter: blur(6px) }
+.close { position: absolute; top: 13px; right: 16px; z-index: 1; background: var(--page) }
+.guide { padding: 30px }
+.guide h2 { padding-right: 32px }
 .context { margin-top: 20px; font-size: 13px; color: var(--muted) }
 .reference, .guide code {
   background: var(--page); border: 1px solid var(--line); padding: 12px; border-radius: 8px;
   font: 13px/1.6 var(--mono); margin-bottom: 18px;
 }
+dialog:has(.card) { width: min(470px, 94%); max-height: 92dvh; overscroll-behavior: contain }
+dialog:has(.readme) { width: min(1050px, 94%); max-width: 100%; overflow: hidden }
+dialog .body:has(.readme) {
+  display: grid; grid-template-columns: clamp(310px, 31%, 340px) minmax(0, 1fr);
+  height: min(770px, 89dvh);
+}
+dialog .card {
+  --inset: 26px;
+  padding: 0 var(--inset) var(--inset); border: none; box-shadow: none; border-radius: 0;
+  background: #f7f9fd; overflow: auto; scrollbar-width: thin;
+}
+dialog .card::before {
+  content: ""; flex: none; height: clamp(94px, 15dvh, 135px); margin: 0 calc(-1 * var(--inset)) -31px;
+  background: #a6d5ff url(sky.webp) right bottom / 156% auto no-repeat; image-rendering: pixelated;
+}
+dialog .card-head { flex-direction: column; align-items: start; position: relative; gap: 15px; flex: none }
+dialog .pixel {
+  width: 64px; height: 64px; border: 4px solid #fff; border-radius: 17px;
+  box-shadow: 0 3px 10px #253b5c1c;
+}
+dialog .save { top: 37px; right: -6px }
+dialog h3 { font-size: 25px; line-height: 1.16; letter-spacing: -.038em; text-wrap: balance }
+dialog .metadata { gap: 6px 14px; margin-top: 8px }
+dialog .metadata .tier { font-weight: 550 }
+dialog .tier:hover { text-decoration: underline }
+.repo-numbers {
+  display: flex; align-items: center; margin: 22px 0 0; padding: 14px 0;
+  border-block: 1px solid var(--line); color: var(--muted); font-size: 12px;
+}
+.repo-numbers > div { flex: auto; display: grid; justify-items: center; gap: 3px }
+.repo-numbers > div + div { border-left: 1px solid var(--line) }
+.repo-numbers span {
+  display: flex; gap: 5px; align-items: center; font-size: 17px; font-weight: 680; color: var(--ink);
+  letter-spacing: -.025em;
+}
+.repo-numbers .icon { width: 16px; height: 16px }
+.forks .icon { color: var(--muted) }
+dialog .description { font-size: 14px; line-height: 1.75; margin: 20px 0 14px }
+dialog .context { display: none }
+dialog .tags { margin: 0 0 auto }
+dialog .tags span { background: #e9eef6 }
+dialog .reference { background: white; font-size: 12px; margin: 18px 0 0; user-select: all }
+dialog .card-bottom { display: flex; flex-wrap: wrap; gap: 9px; padding-top: 22px; border: none }
+@media (min-width: 801px) {
+  dialog .card:has(+ .readme) { scroll-padding-bottom: 135px }
+  dialog .card:has(+ .readme) .card-bottom {
+    position: sticky; bottom: calc(-1 * var(--inset)); background: #f7f9fd;
+    margin-bottom: calc(-1 * var(--inset)); padding-block: 16px var(--inset);
+  }
+}
+@media (min-width: 801px) and (max-height: 800px) {
+  dialog .card:has(+ .readme) { --inset: 21px }
+  dialog .card::before { height: 88px }
+  dialog .card-head { gap: 10px }
+  dialog h3 { font-size: 22px }
+  .repo-numbers { margin-top: 15px; padding: 10px 0 }
+  dialog .description { line-height: 1.6; margin: 14px 0 12px }
+}
+dialog .card-bottom > a, dialog .copy, .show-command {
+  display: flex; align-items: center; justify-content: center; gap: 7px; height: 41px;
+  border-radius: 9px; font-size: 14px; font-weight: 580; white-space: nowrap;
+}
+dialog .card-bottom > a { flex: 1; background: white; border: 1px solid var(--line); color: var(--ink) }
+dialog .card-bottom > a:hover { border-color: #acc0ef; color: var(--blue) }
+.copy-actions, dialog .card-bottom > .copy { flex: 1 0 100% }
+.copy-actions { display: flex }
+dialog .copy, .show-command { background: var(--blue); color: white }
+dialog .copy:hover, .show-command:hover { background: #2047b7; color: white }
+.copy-actions .copy { flex: 1; border-radius: 9px 0 0 9px }
+.show-command { width: 42px; border-radius: 0 9px 9px 0; border-left: 1px solid #ffffff45 }
+.show-command[aria-expanded=true] .icon { transform: rotate(180deg) }
+.readme {
+  min-height: 0; display: flex; flex-direction: column; border-left: 1px solid var(--line);
+}
+.readme-bar, .readme h4 { display: flex; align-items: center; gap: 9px }
+.readme-bar { flex: none; justify-content: space-between; height: 58px; padding: 0 68px 0 30px; border-bottom: 1px solid #e9edf3 }
+.readme-bar small { font-size: 12px; color: var(--muted) }
+.readme h4 { margin: 0; font-size: 14px; font-weight: 640 }
+.readme h4 .icon { color: var(--blue) }
+.readme p { margin: auto; padding: 24px; color: var(--muted); font-size: 14px }
+.readme a { color: var(--blue); font-weight: 550 }
+.readme iframe { display: block; width: 100%; min-height: 0; border: none; flex: 1 }
 .guide { line-height: 1.7; overflow-wrap: anywhere }
 .guide code { padding: 2px 4px }
 .guide h3, dt { font-weight: 650; font-size: 16px; margin-top: 16px }
@@ -426,9 +530,43 @@ dd { color: var(--body); margin: 0 }
   .card-bottom a, .card-bottom button { min-height: 36px }
   .pages { gap: 4px }
   .pages button { width: 30px; height: 32px }
-  dialog .card, .guide { padding: 22px }
-  dialog h3 { font-size: 19px }
+  .guide { padding: 18px }
   footer span { width: 100% }
+}
+@media (max-width: 800px) {
+  dialog .card { --inset: 18px }
+  dialog:has(.readme) { margin-bottom: 0; width: 100%; max-height: 98dvh; border-radius: 20px 20px 0 0 }
+  dialog .body:has(.readme) {
+    display: flex; flex-direction: column; height: 94dvh; overflow: auto;
+    padding: 18px 18px max(14px, env(safe-area-inset-bottom));
+  }
+  dialog .card:has(+ .readme) { display: contents }
+  dialog .card:has(+ .readme)::before, dialog:has(.readme) .tags { display: none }
+  dialog:has(.readme) .card-head { flex-direction: row; padding-right: 70px; align-items: center; gap: 10px }
+  dialog:has(.readme) .save { top: -5px; right: 34px }
+  dialog:has(.readme) .pixel { width: 43px; height: 43px; border: none; box-shadow: none; border-radius: 11px }
+  dialog h3 { font-size: 19px }
+  dialog .metadata { gap: 3px 10px; margin-top: 4px; font-size: 12px }
+  dialog .description { margin: 12px 0; font-size: 14px }
+  dialog:has(.readme) .description { flex: none; max-height: 18dvh; overflow: auto; line-height: 1.55 }
+  .repo-numbers { margin-top: 14px; padding: 0; border: none; gap: 15px }
+  .repo-numbers > div { display: flex; align-items: center; gap: 5px; flex: none }
+  .repo-numbers > div + div { border: none }
+  .repo-numbers span { font-size: 13px }
+  .readme { min-height: 145px; flex: 1; margin-inline: -18px; border: none; border-block: 1px solid var(--line) }
+  .readme-bar { padding-inline: 18px; height: 42px; border: none }
+  .readme h4 { font-size: 13px }
+  dialog:has(.readme) .reference { margin-top: 12px; order: 1; padding: 7px }
+  dialog:has(.readme) .card-bottom { flex: none; order: 2; padding-top: 12px }
+  dialog:has(.readme) :is(.copy-actions, .card-bottom > .copy) { flex: 1.7 0 auto; min-width: 155px; width: auto }
+  dialog:has(.readme) .card-bottom > a { min-width: 86px }
+}
+@media (max-width: 380px) {
+  .repo-numbers { gap: 9px; flex-wrap: wrap }
+  .repo-numbers > div { gap: 3px; font-size: 11px }
+  .repo-numbers span { gap: 3px; font-size: 12px }
+  dialog .copy, dialog .card-bottom > a { font-size: 12px; gap: 4px }
+  .show-command { width: 33px }
 }
 @media (max-width: 540px) {
   .filters label .icon:first-child { display: none }

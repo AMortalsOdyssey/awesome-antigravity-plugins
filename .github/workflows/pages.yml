@@ -3,6 +3,8 @@ name: Deploy SEO Directory to GitHub Pages
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: '23 3 * * *'
   workflow_dispatch:
 
 permissions:
@@ -21,19 +23,57 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
+      - name: Restore daily star counts
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            dist/assets/star-history.json
+            dist/assets/current.json
+          key: star-history-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: star-history-v1-
+
+      - name: Refresh repository metrics and cache public READMEs
+        timeout-minutes: 10
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/refresh_stats.py --readmes dist/readmes --output dist/assets/current.json
+
+      - name: Install image renderer
+        run: python3 -m pip install 'Pillow>=10.3'
+
+      - name: Render plugin screenshots
+        if: hashFiles('dist/assets/current.json') != ''
+        timeout-minutes: 8
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/previews.py
+
       - name: Validate curated list & build static site
         env:
           SITE_URL: ${{ vars.SITE_URL || 'https://bitq-m.github.io/awesome-antigravity-plugins' }}
           GOOGLE_SITE_VERIFICATION: ${{ vars.GOOGLE_SITE_VERIFICATION || '' }}
+          GA_MEASUREMENT_ID: ${{ vars.GA_MEASUREMENT_ID || '' }}
         run: |
           python3 scripts/validate.py
-          python3 scripts/build_site.py --out dist
+          python3 scripts/build_site.py --out dist --stats dist/assets/current.json --covers
+
+      - name: Retain daily star counts
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            dist/assets/star-history.json
+            dist/assets/current.json
+          key: star-history-v1-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

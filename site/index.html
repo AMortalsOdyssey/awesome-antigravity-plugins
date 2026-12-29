@@ -1,61 +1,4 @@
-<!doctype html>
-<html lang="$lang">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>$title</title>
-  <meta name="description" content="$description">
-  <meta name="google-site-verification" content="$verification">
-  <meta name="robots" content="index, follow, max-image-preview:large">
-  <link rel="canonical" href="$canonical">
-  <link rel="alternate" hreflang="en" href="$base/">
-  <link rel="alternate" hreflang="zh-CN" href="$base/zh/">
-  <link rel="alternate" hreflang="x-default" href="$base/">
-  <link rel="icon" href="${prefix}favicon.svg" type="image/svg+xml">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Awesome Antigravity Plugins">
-  <meta property="og:title" content="$title">
-  <meta property="og:description" content="$description">
-  <meta property="og:url" content="$canonical">
-  <meta property="og:image" content="$image">
-  <meta property="og:locale" content="$locale">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="$title">
-  <meta name="twitter:description" content="$description">
-  <meta name="twitter:image" content="$image">
-  <link rel="preload" as="font" type="font/woff2" href="${prefix}assets/geist-latin.woff2" crossorigin>
-  <link rel="stylesheet" href="${prefix}assets/directory.css?v=$css_version">
-  <script defer src="${prefix}assets/directory.js?v=$js_version"></script>
-  <script type="application/ld+json">$schema</script>
-  <script type="application/json" id="category-links">$category_links</script>
-</head>
-<body>
-  $icons
-  <header id="hero-window">
-    <nav class="wrap" aria-label="{{Main|主导航}}">
-      <a class="brand" href="./"><img src="${prefix}favicon.svg" width="32" height="32" alt="">Awesome Antigravity</a>
-      <div class="links" id="links">
-        <a class="current" href="#finder-window">{{Directory|插件目录}}</a>
-        <a href="#quickstart-window">{{Install guide|安装指南}}</a>
-        <a href="#security-banner">{{Trust levels|权限分级}}</a>
-        <a class="compact-link" href="$repo" target="_blank" rel="noopener">GitHub ↗</a>
-        <a class="compact-link" href="$repo/issues/new?template=submit-plugin.yml" target="_blank" rel="noopener">{{Submit plugin|提交插件}} ↗</a>
-      </div>
-      <a class="github" href="$repo" target="_blank" rel="noopener" aria-label="GitHub">
-        <svg class="icon" aria-hidden="true"><use href="#github"/></svg><span>GitHub</span>
-      </a>
-      <a id="language" href="{{./zh/|../}}" lang="{{zh-CN|en}}">
-        <svg class="icon" aria-hidden="true"><use href="#globe"/></svg>{{中文|EN}}
-      </a>
-      <a class="submit" href="$repo/issues/new?template=submit-plugin.yml" target="_blank" rel="noopener">
-        <svg class="icon" aria-hidden="true"><use href="#plus"/></svg>{{Submit plugin|提交插件}}
-      </a>
-      <button class="menu enhanced" aria-label="{{Menu|菜单}}" aria-expanded="false" aria-controls="links">
-        <svg class="icon" aria-hidden="true"><use href="#menu"/></svg>
-      </button>
-    </nav>
-  </header>
-  <main>
+    <script type="application/json" id="category-links">$category_links</script>
     <div class="hero">
       <div class="wrap">
         <h1>{{Plugin Directory|插件目录}}</h1>
@@ -63,12 +6,13 @@
           <span><svg class="icon" aria-hidden="true"><use href="#users"/></svg><b>$community</b> {{community plugins|款社区插件}}</span>
           <span><svg class="icon" aria-hidden="true"><use href="#store"/></svg><b>$marketplace</b> {{Marketplace extensions|款应用市场扩展}}</span>
         </div>
-        <label class="search enhanced">
+        <div class="search enhanced" role="search">
           <svg class="icon" aria-hidden="true"><use href="#magnifier"/></svg>
           <input id="search" type="search" autocomplete="off" aria-keyshortcuts="Meta+k Control+k /"
                  placeholder="{{Search plugins, authors, or tags…|搜索插件、作者或标签…}}" aria-label="{{Search plugins|搜索插件}}" spellcheck="false">
           <kbd>⌘ K</kbd>
-        </label>
+          <button id="smart" type="button" aria-pressed="false" title="{{Describe what you want to do|用一句话描述需求}}"><svg class="icon" aria-hidden="true"><use href="#spark"/></svg>{{Smart search|智能搜索}}</button>
+        </div>
       </div>
     </div>
     <div class="wrap directory" id="finder-window">
@@ -118,6 +62,19 @@
           <button data-group="">{{All|全部}} <small></small></button>
           $groups
         </nav>
+        <div class="sort-row enhanced">
+          <div class="sort" role="group" aria-label="{{Sort by|排序方式}}">
+            <button data-sort="" aria-pressed="true">{{Default|默认排序}}</button>
+            <button data-sort="stars" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#star"/></svg>{{Stars|按 Star}}</button>
+            <button data-sort="hot" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#flame"/></svg>{{Hot|按热度}}</button>
+            <button data-sort="trending" aria-pressed="false">{{7-day gain|本周飙升}}</button>
+            <button data-sort="rising" aria-pressed="false">{{Growth %|增长率}}</button>
+            <button data-sort="new" aria-pressed="false">{{New|最新收录}}</button>
+            <button data-sort="updated" aria-pressed="false">{{Updated|最近更新}}</button>
+          </div>
+          <small id="sort-info" hidden><span hidden><a href="#heat-guide">{{How is heat calculated?|热度怎么算？}}</a> · </span><time>$stats_date</time></small>
+        </div>
+        <p id="ranking-note" role="status" hidden></p>
         <div class="cards">$cards</div>
         <div id="empty" hidden>
           <h3>{{No matching plugins|没有匹配的插件}}</h3>
@@ -127,6 +84,15 @@
         <nav class="pages" aria-label="{{Result pages|结果分页}}"></nav>
       </section>
     </div>
+    <div id="compare-bar" hidden>
+      <div class="chosen"></div>
+      <button class="submit" id="compare-open">{{Compare|开始对比}}</button>
+      <button id="compare-clear" aria-label="{{Clear comparison|清空对比}}"><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button>
+    </div>
+    <section id="comparison" class="guide enhanced" hidden>
+      <h2>{{Compare plugins|插件对比}}</h2>
+      <div class="compare-scroll"><table></table></div>
+    </section>
     <section id="quickstart-window" class="guide wrap">
       <h2>{{Install guide|安装指南}}</h2>
       <h3>{{Marketplace extensions|应用市场扩展}}</h3>
@@ -136,6 +102,12 @@
       <p>{{Current workspace|当前工作区}} <code>.agents/plugins/</code><br>{{All workspaces|全局}} <code>~/.gemini/config/plugins/</code></p>
       <p>{{Enable the plugin in Customizations → Plugins or use|在 Customizations → Plugins 中启用插件，或执行}} <code>agy plugin enable &lt;dir&gt;</code></p>
       <a href="$repo/blob/main/{{README.md#quick-install--plugin-anatomy|README_CN.md#快速安装指南与标准插件结构}}" target="_blank" rel="noopener">{{Plugin directory layout|插件目录结构}} ↗</a>
+    </section>
+    <section id="heat-guide" class="guide wrap enhanced">
+      <h2>{{How is heat calculated?|热度怎么算？}}</h2>
+      <p>{{Each fork counts as two stars. The logarithm narrows the gap between large and small projects. A repository last pushed 30 days ago gets half the score of an equally popular one updated today.|每个 Fork 按两颗 Star 计。取对数缩小大小项目间的差距。Star 和 Fork 相同时，30 天前最后推送的仓库得分是当天推送的一半。}}</p>
+      <p><code>10 × log₂(1 + Stars + 2 × Forks) ÷ (1 + {{days since push|距上次推送天数}} / 30)</code></p>
+      <p>{{Scores are rounded to the nearest integer using GitHub data from|按 GitHub 快照计算并四舍五入到整数，快照日期为}} $stats_date (UTC){{. Entries without data appear last.|。缺少统计数据的条目排在末尾。}}</p>
     </section>
     <section id="security-banner" class="guide wrap">
       <h2>{{Trust levels|权限分级}}</h2>
@@ -149,16 +121,3 @@
       </dl>
       <a href="$repo/blob/main/SECURITY.md{{#security-policy--trust-architecture|#安全策略与权限分级规范简体中文}}" target="_blank" rel="noopener">{{Read the security policy|查看完整安全策略}} ↗</a>
     </section>
-  </main>
-  <footer class="wrap">
-    <span>Awesome Antigravity Plugins · CC0</span>
-    <a href="$repo/blob/main/CONTRIBUTING.md">{{Contributing|贡献指南}} ↗</a>
-    <a href="#hero-window">{{Back to top|回到顶部}} ↑</a>
-  </footer>
-  <dialog aria-labelledby="dialog-title">
-    <button class="close" aria-label="{{Close|关闭}}">×</button>
-    <div class="body"></div>
-  </dialog>
-  <div id="toast" role="status" hidden></div>
-</body>
-</html>

@@ -64,6 +64,16 @@ class Plugin:
         return self.catalog_id or (self.repo or self.url).rstrip("/").lower()
 
     @property
+    def github_repo(self) -> str:
+        match = re.fullmatch(r"https://github\.com/([\w.-]+/[\w.-]+)(?:/tree/.+|/)?", self.repo)
+        if not match:
+            return ""
+        slug = match[1].removesuffix(".git")
+        if any(part in {"", ".", ".."} for part in slug.split("/")):
+            return ""
+        return slug.lower()
+
+    @property
     def author(self) -> str:
         parsed = urlparse(self.repo or self.url)
         if parsed.hostname == "github.com":
