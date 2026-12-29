@@ -742,6 +742,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[agy-accounts](https://github.com/saumiktewari/antigravity-multi-account)** — Single-binary Rust CLI for switching Antigravity CLI accounts on macOS and Linux, with per-account plan and `5h`/weekly quota, quota-based rotation, and credentials kept in the OS keychain. `Rust CLI`
 - 🔵 **[agy-switcher](https://github.com/ParsifalC/agy-switcher)** — Pure-local Swift CLI for switching Google Antigravity Desktop 2.x accounts on macOS and Windows with zero network calls, non-revoking onboarding, native Keychain/DPAPI storage, transactional rollback, and PBKDF2+AES-256-GCM cross-device export/import. `Swift CLI`
 - 🔵 **[agy-gateway](https://github.com/sobamemil/agy-gateway)** — Local multi-account gateway and ACP multiplexer wrapping the unmodified official `agy` CLI with isolated per-account homes, automatic mid-session quota failover, expiring-window auto routing, sticky prompt cache, OpenAI `/v1`, and an EN/KO web console. `Node.js · ACP + CLI Gateway`
+- 🔵 **[Antigravity Quick Switcher](https://github.com/itsatnorz/antigravity-quick-switcher)** — Native C++20/Win32 Windows app for one-click Antigravity account switching, with live quota/reset view, best-account suggestion, Smart Handoff prompt, backup and rollback. Fully offline, Persian RTL + English UI. `Windows · Desktop App + IDE Extension`
 
 ### Local setup
 
