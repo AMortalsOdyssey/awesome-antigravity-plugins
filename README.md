@@ -114,6 +114,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[AGY Van Gogh Gallery](https://github.com/polohu886/agy-vangogh-themes)** — Ten native WCAG AA themes (5 Dark + 5 Light) from public-domain Vincent van Gogh museum paintings with 1600×900 Home wallpapers, center-feathered Chat backdrops, and 9-stop double-rail starlight chatColumn SVGs (zero scripts or CDP). `Theme Plugin · MIT`
 - 🟢 **[Antigravity MC Theme](https://github.com/ballShell/antigravity-mc-theme)** — Animated pixel-art light and dark theme with five Minecraft-inspired scenes. Each app launch picks a random scene and matching UI and syntax colors; the Overworld sky follows Beijing time. No injection. `macOS · Theme + Sidecar · MIT`
 - 🟢 **[Cosmic Horizons](https://github.com/javamercy/antigravity-themes)** — Paired Dark and Light native WCAG AA cosmic UI themes with custom Home and Chat WebP backdrops, Strong contrast tokens, and a selective theme installer. `Theme Plugin · MIT`
+- 🔵 **[Hakiaura](https://github.com/ffainy/Hakiaura)** — Multi-theme frosted-glass UI/UX suite via local CDP injection with dark/light presets, typography engine, periodic-table model selector, pixel Hakimi desktop mascot, and WebGL2 home stage. `Desktop · Theme + Sidecar + HUD`
 
 ### Chinese localization
 
@@ -171,6 +172,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[AGY Context (`ahmetdotsh`)](https://github.com/ahmetdotsh/agy-context)** — Native sidecar plugin to inspect live context window usage, prompt cache efficiency, and per-turn token breakdowns. `Aux Pane Sidecar`
 - 🟢 **[Antigravity Desktop Context](https://github.com/dimitr-io/antigravity-desktop-context)** — Live `/context` side panel inspector for the Antigravity 2.0 desktop app. `Aux Pane Sidecar`
 - 🟢 **[Antigravity Context Intelligence](https://github.com/souhhcong/antigravity-context-intelligence)** — Local context window monitor with a 10-category token breakdown, cache hit rate and miss causes, learned compaction thresholds, session cost and quota, a 4-tab `agy` TUI, and opt-in guardrail hooks, using 0 extra LLM tokens. `Aux Pane Sidecar + CLI statusLine + IDE Extension`
+- 🟢 **[Hakiprism](https://github.com/ffainy/Hakiprism)** — Zero-CDP context prism and diagnostics plugin with token and cache breakdowns, prompt anatomy audit, timelines, file and command activity, multi-agent fleet views, inline `/prism` MCP App, and CLI statusLine. `Sidecar + MCP App + Skill + CLI statusLine`
 
 ### Token costs & cache
 
@@ -225,6 +227,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[memhole](https://github.com/nanafy/memhole)** — Local SQLite memory plugin (`Apache-2.0`) sharing raw dated chats across Antigravity (`agy`), Claude Code, Codex, Hermes, pi, and opencode via local EmbeddingGemma + FTS5 search (97.4% LongMemEval-S), zero API keys. `Cross-Platform · MCP + Hooks + Skills + Statusline`
 - 🔵 **[AntiGravity Features (Toolkit)](https://github.com/WiseYaroslav28/antigravity-features-v2)** — 100% local MIT suite (Win/macOS/Linux): 4-layer chat memory (SQLite FTS5, relation graph, offline ONNX), 0-output-token BYOK `gemini-decision-1` MCP, 12-language UI, Context X-Ray, bookmarks, `/guide`, and Wrapped PNG exports. `Desktop UI + MCP + Skills`
 - 🔵 **[RAMen](https://github.com/MatthewLeibel/ramen-mcp)** — Memory shared by Antigravity, Gemini CLI, Claude, ChatGPT and Cursor over a remote MCP server: dated notes, and long chats saved here and continued in another app. `MIT` plugin, closed-source hosted service, free key needed. `Cross-Platform · MCP + Skill`
+- 🟢 **[Hakimem](https://github.com/ffainy/Hakimem)** — Native cross-workspace memory plugin with dual-layer isolated SQLite stores, seven memory levels, startup snapshot and keyword-hit injection, reflection prompts, and three-round `/dream` consolidation. `MCP + Hooks + Rules + Skills`
 
 ### Speed & compression
 
