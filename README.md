@@ -210,6 +210,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[Session Title](https://github.com/Daytimeflow/agy-session-title)** — Structured conversation auto-titling for Antigravity with zero-config and background modes, manual-edit lock, and a bilingual EN/ZH MCP App panel for batch history preview, 5-step restore, and undo. `macOS · Linux · Windows · MCP App + Hooks + Skill + Rules`
 - 🟢 **[Anti-Power](https://github.com/mikessslxxx/anti-power)** — Local session management utility to browse, inspect, and clean up conversation histories across Antigravity Desktop App and Antigravity CLI (`agy`). `CLI / Session Utility`
 - 🟢 **[Chat to Image (`chat-share-image`)](https://github.com/anbs01/antigravity-chat-share-image)** — Exports local Antigravity conversations into 750px Retina dark/light image cards with syntax highlighting, 4,000px multi-card slicing, clipboard copy, and offline zero-token rendering. `Cross-Platform · Aux Pane Sidecar`
+- 🟢 **[Auto Archive Conversations (`antigravity-auto-archive`)](https://github.com/ZhangJiShun/antigravity-auto-archive)** — Zero-dependency, zero-token scheduled sidecar auto-archiving inactive chats after a custom timeframe (`7d`, `14d`, `2w`, `never`), honoring `last_user_view_time`, protecting pinned/starred/unread threads, with batch undo. `Cross-Platform · Sidecar + Skill`
 
 ### Prompt tools
 
