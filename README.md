@@ -373,6 +373,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[Amonit](https://github.com/amonitdev/amonit-mcp-plugins/tree/main/antigravity)** ([Repo](https://github.com/amonitdev/amonit-mcp-plugins)) — MIT plugin connecting Amonit's hosted on-call alerting MCP server (OAuth sign-in; the service is closed source): who is on call, open alerts, acknowledge or resolve, notes, overrides. No hooks or scripts. `MCP`
 - 🔵 **[MarsEdge](https://marsedge.vip/en/spread/mcp/)** ([Repo](https://github.com/akgod/marsedge-mcp)) — MIT plugin with a keyless remote Streamable HTTP MCP server, local `stdio` package, `.mcp.json`, and `SKILL.md` for 1s perpetual futures spreads, 13-venue funding carry APR, and 4-leg PnL simulation across 15 exchanges. `MCP + Skill`
 - 🔵 **[BlenderAPI](https://blenderapi.com/mcp)** ([Repo](https://github.com/BlenderAPI/blenderapi-mcp)) — MIT plugin with a remote Streamable HTTP MCP server for Blender Cycles and EEVEE Next rendering, with `SKILL.md` and `.mcp.json` config (API key required). `Remote MCP`
+- 🔵 **[CarsXE](https://github.com/carsxe/carsxe-mcp-server)** — MIT plugin (`mcp_config.json` + 16 skills) connecting CarsXE's hosted Streamable HTTP MCP server (OAuth 2.1 + PKCE) for vehicle data: VIN and license plate decoding, specs, market value, history, safety recalls, images, OBD codes, and VIN OCR. `Remote MCP + 16 Skills`
 
 | Plugin | Catalog ID | Highlights |
 | :--- | :--- | :--- |
