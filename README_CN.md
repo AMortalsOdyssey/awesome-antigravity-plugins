@@ -367,6 +367,7 @@
 - 🟢 **[Postman Studio (`agy-postman`)](https://github.com/biTQ-m/agy-postman)** — 右侧辅助栏零依赖 HTTP / REST / SSE 接口调试工作台，内置零 CORS 本地 Node 代理、DNS/TLS/TTFB 耗时瀑布图、`transcript.jsonl` 接口自动嗅探、Postman v2.1 导入导出与并发压测。`Aux Pane Sidecar + Skill`
 - 🔵 **[Carbium](https://github.com/carbium-sh/carbium-js/tree/main/plugins/carbium)**（[源码仓库](https://github.com/carbium-sh/carbium-js)） — MIT 插件，含 Solana API 技能与本地 `stdio` MCP 服务，调用 Carbium 托管 API：读取 RPC 与 DAS、获取路由报价与未签名交易、检索文档。报价与文档无需 Key；默认只读，不签名也不发送交易。`MCP + Skill`
 - 🔵 **[Amonit](https://github.com/amonitdev/amonit-mcp-plugins/tree/main/antigravity)**（[源码仓库](https://github.com/amonitdev/amonit-mcp-plugins)） — MIT 插件，连接 Amonit 托管的值班告警 MCP 服务（OAuth 登录，服务本身闭源）：查看值班人员与未处理告警，确认或解决告警，添加备注，创建临时替班。无钩子与脚本。`MCP`
+- 🔵 **[MarsEdge](https://marsedge.vip/spread/mcp/)**（[源码仓库](https://github.com/akgod/marsedge-mcp)） — MIT 插件，含免 Key 远程 Streamable HTTP MCP、本地 `stdio`、`.mcp.json` 与 `SKILL.md`，查询 15 所 1 秒永续价差、13 所资费年化与 4 腿净利模拟。`MCP + Skill`
 - 🔵 **[BlenderAPI](https://blenderapi.com/mcp)**（[源码仓库](https://github.com/BlenderAPI/blenderapi-mcp)） — MIT 插件，提供远程 Streamable HTTP MCP 服务，用于 Blender Cycles 与 EEVEE Next 渲染，含 `SKILL.md` 与 `.mcp.json` 配置（需 API Key）。`Remote MCP`
 
 | 插件名称 | Catalog ID | 核心能力 |
