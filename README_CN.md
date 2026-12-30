@@ -526,6 +526,7 @@
 
 - 🔵 **[agy-hq](https://github.com/zjshen14/agy-hq)** — 轻量级主动式个人智能体操作系统（`Apache-2.0`），将常驻运行的 Mac 或 Linux Antigravity 工作站升级为支持定时巡检与上下文联动的全天候个人助手。`Go + Skills + Automation`
 - 🟢 **[Antigravity n8n Skills](https://github.com/WilkoMarketing/antigravity-n8n-skills)** — 专为 n8n 自动化工作流编排、节点参数配置与校验打造的 Antigravity 技能集。`n8n Skills`
+- 🔵 **[Corsair](https://github.com/corsairdev/agent-plugins/tree/main/plugins/corsair)**（[源码仓库](https://github.com/corsairdev/agent-plugins)） — `Apache-2.0` 插件，含 5 个技能，接入 Corsair 托管 MCP 服务器（OAuth 登录，服务端闭源），可在 Gmail、Slack、GitHub、Notion 等 2,000+ 应用中搜索和操作，并支持为改动设置审批规则。`Remote MCP + Skills`
 
 | 插件名称 | Catalog ID | 核心能力 |
 | :--- | :--- | :--- |

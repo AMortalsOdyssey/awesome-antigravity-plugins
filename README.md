@@ -526,6 +526,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 
 - 🔵 **[agy-hq](https://github.com/zjshen14/agy-hq)** — Lightweight proactive Personal Agent OS (`Apache-2.0`) turning an always-on Mac or Linux workstation running Google Antigravity into a scheduled, context-aware assistant. `Go + Skills + Automation`
 - 🟢 **[Antigravity n8n Skills](https://github.com/WilkoMarketing/antigravity-n8n-skills)** — Specialized Antigravity skills for n8n workflow design, node configuration, and schema validation. `n8n Skills`
+- 🔵 **[Corsair](https://github.com/corsairdev/agent-plugins/tree/main/plugins/corsair)** ([Repo](https://github.com/corsairdev/agent-plugins)) — `Apache-2.0` plugin with 5 skills that connects Corsair's hosted MCP server (OAuth sign-in; the service is closed source) to search and act in Gmail, Slack, GitHub, Notion and 2,000+ more apps, with approval rules for changes. `Remote MCP + Skills`
 
 | Plugin | Catalog ID | Highlights |
 | :--- | :--- | :--- |
