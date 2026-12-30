@@ -266,6 +266,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[CrewBee](https://github.com/CrewBeeLab/CrewBee/tree/main/integrations/antigravity)** — MIT Agent Team definition and task execution toolkit compiling reusable 4-file Team assets into native Antigravity plugin bundles (Leader, read-only investigators, and independent reviewer). `Subagents + Skills + Rules`
 - 🔵 **[Rush](https://github.com/phnx-labs/rush-mcp/tree/main/plugins/rush-cloud)** ([Repo](https://github.com/phnx-labs/rush-mcp)) — MIT plugin (`plugins/rush-cloud`) connecting the hosted Rush MCP server (OAuth or API key; commercial service) with 6 skills to hand a task to a cloud agent and get back a pull request, report, files or an answer, run tasks in parallel, and save reusable agents. `MCP + Skills`
 - 🟢 **[Codeck (`codeck`)](https://codeck.isdou.dev/)** ([Repo](https://github.com/isdou/codeck)) — Codex-first multi-model orchestration & context handoff MCP server + skill for explicitly delegating tasks to Gemini, Claude, Kimi, Grok & Antigravity with a local SQLite archive and resumable runs. `Cross-Platform · MCP + Skill + CLI`
+- 🟢 **[gemini-mpm](https://github.com/asabadyr/gemini-mpm)** — MIT multi-agent workflow plugin with native PreToolUse/Stop safety hooks, 4 read-only critics, dynamic 3-slot model routing (`mpm-models.py`), 14 slash skills, and a zero-dependency Aux Pane subagent/ETA sidecar. `Hooks + Subagents + Aux Pane Sidecar + Skills`
 
 ### Agent chat
 
