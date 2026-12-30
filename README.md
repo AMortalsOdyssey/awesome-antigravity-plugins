@@ -119,6 +119,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[Cosmic Horizons](https://github.com/javamercy/antigravity-themes)** — Paired Dark and Light native WCAG AA cosmic UI themes with custom Home and Chat WebP backdrops, Strong contrast tokens, and a selective theme installer. `Theme Plugin · MIT`
 - 🔵 **[Hakiaura](https://github.com/ffainy/Hakiaura)** — Multi-theme frosted-glass UI/UX suite via local CDP injection with dark/light presets, typography engine, periodic-table model selector, pixel Hakimi desktop mascot, and WebGL2 home stage. `Desktop · Theme + Sidecar + HUD`
 - 🟢 **[Breaking Bad Theme (`heisenberg-workbench`)](https://github.com/xspmt/agy-theme-breaking-bad-workbench)** — Animated pixel-art Breaking Bad dark and light themes (`MIT`) whose Python stdlib lifecycle hooks sync the lab wallpaper and purity progress bar across five agent states up to 99.1% Done, with zero CDP injection. `Cross-Platform · Theme + Hooks`
+- 🟢 **[Gemini Hakimi Theme](https://github.com/DanLanEX/gemini-hakimi-theme)** — Paired Dark and Light native WCAG AA Gemini-chan theme plugin (3 presets, 6 themes): HD static, 24fps seamless animated WebP, and 16-bit lossless pixel art with 3-stage blink and 2D wave tail wag, plus custom chatColumn SVGs and zero CDP/injection. `Theme Plugin · CC BY-NC-SA 4.0`
 
 ### Chinese localization
 
