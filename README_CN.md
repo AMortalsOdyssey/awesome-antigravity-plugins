@@ -102,7 +102,7 @@
 
 - 🔵 **[Antigravity Codex Theme (`nkjDSLcvanv`)](https://github.com/nkjDSLcvanv/antigravity-codex-theme)** — 不修改原始安装包的 34 模块桌面增强插件：支持按需注入 Codex 昼夜双主题、1,900+ 词条中文汉化、嵌入式设置页与四态实时用量灯。`Theme + zh-CN`
 - 🔵 **[船板主题、字体与汉化补丁 (`Anarcadia`)](https://github.com/Anarcadia/chuanban-antigravity-theme-patch)** — 采用 Skill 引导与运行时 CDP 无侵入注入的桌面端美化方案，提供暖纸三预设配色、更纱/Anthropic 三层字体栈与局部汉化。`Theme + Skill`
-- 🟡 **[Antigravity Themes](https://github.com/materialwebunofficial/antigravity-themes)** — 面向 Antigravity Desktop 的第三方深浅色界面配色主题合集。`Themes`
+- 🟡 **[Antigravity Themes (`materialwebunofficial`)](https://github.com/materialwebunofficial/antigravity-themes)** — 面向 Antigravity Desktop 的第三方深浅色界面配色主题合集。`Themes`
 - 🔵 **[Antigravity Isdou Theme (`isdou`)](https://theme.isdou.dev/?ref=awesome)** ([Repo](https://github.com/isdou/antigravity-isdou-theme)) — 零改包运行时 CDP 注入的 Antigravity 桌面端主题与工作台套件（支持 `macOS` / `Windows` / `Linux`）：含昼夜极简主题、简体中文汉化、5h/周双配额 HUD、UI 资产库与 Skill Token 审计，支持一键无损还原。`Theme + zh-CN + HUD`
 - 🟢 **[Antigravity Spacetime](https://github.com/dellanio/antigravity-spacetime)** — 深色动态宇宙主题：弯曲的青蓝至紫罗兰色时空漏斗、漩涡、发光粒子与漂移小行星，以动态 SVG 壁纸形式用于 Home 与 Chat，支持减少动态效果。 `Theme Plugin · MIT`
 - 🟢 **[Clyde Antigravity Themes](https://clydetools.com/antigravity-themes/?ref=awesome-agy)**（[源码仓库](https://github.com/sands321/clyde-antigravity-themes)） — 11 套 100% 免费 MIT 原生 WCAG AA 主题（8 视觉世界：暖纸昼夜、京都雨夜、深海荧光、冬日初雪、像素浮空温室、抹茶水墨、金缮余烬、玫瑰羊皮纸），含 33 枚纯 CSS 动态 SVG 壁纸与 11 套 CLI 方案，适配 Antigravity v2.42+。`Theme Plugin · MIT`
@@ -119,6 +119,7 @@
 - 🟢 **[Cosmic Horizons](https://github.com/javamercy/antigravity-themes)** — 配对深浅色原生 WCAG AA 宇宙 UI 主题包，含定制 Home/Chat WebP 壁纸、高对比度配色与可选主题安装脚本。`Theme Plugin · MIT`
 - 🔵 **[Hakiaura](https://github.com/ffainy/Hakiaura)** — 通过本地 CDP 注入实现的多主题磨砂玻璃界面套件：内置深浅双主题预设、排版引擎、元素周期表选模器、像素哈基米桌宠与 WebGL2 互动首页舞台。`Desktop · Theme + Sidecar + HUD`
 - 🟢 **[Breaking Bad Theme (`heisenberg-workbench`)](https://github.com/xspmt/agy-theme-breaking-bad-workbench)** — 《绝命毒师》像素风深浅双色动态主题（`MIT`），通过 Python 标准库生命周期钩子将实验室壁纸与纯度进度条同步至五种智能体状态（完成时达 99.1%），零改包与零 CDP 注入。`Cross-Platform · Theme + Hooks`
+- 🟢 **[Antigravity Themes (`yuzhiqiang1993`)](https://yuzhiqiang1993.github.io/antigravity-themes/)**（[源码仓库](https://github.com/yuzhiqiang1993/antigravity-themes)） — 开源双模式 `.agtheme` 社区主题库，CI 校验 WCAG AA 对比度与 SVG 安全，提供自适应流式动画壁纸与零 JS 输入框互动精灵。`Theme Registry · MIT`
 
 ### 中文汉化
 
