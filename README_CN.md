@@ -267,6 +267,7 @@
 - 🟢 **[CrewBee](https://github.com/CrewBeeLab/CrewBee/tree/main/integrations/antigravity)** — MIT 开源的 Agent Team 定义与任务执行工具，将可复用的 4 文件 Team 资产编译为原生 Antigravity 插件包（含主控 Leader、只读调查员与独立审查员）。 `Subagents + Skills + Rules`
 - 🔵 **[Rush](https://github.com/phnx-labs/rush-mcp/tree/main/plugins/rush-cloud)**（[源码仓库](https://github.com/phnx-labs/rush-mcp)） — MIT 许可的插件（位于 `plugins/rush-cloud`），接入托管的 Rush MCP 服务（OAuth 或 API key；商业服务），附带 6 个技能：把任务交给云端智能体并取回 PR、报告、文件或答案，并行运行多个任务，保存可复用的智能体。`MCP + Skills`
 - 🟢 **[Codeck (`codeck`)](https://codeck.isdou.dev/)**（[源码仓库](https://github.com/isdou/codeck)） — Codex 优先的多模型编排与上下文接力 MCP 服务及技能，按需显式调用 Gemini、Claude、Kimi、Grok 与 Antigravity，内置本地 SQLite 归档与长任务接力。`Cross-Platform · MCP + Skill + CLI`
+- 🟢 **[agy-codex-loop (cagy)](https://github.com/hao405/agy-codex-loop)** — MIT 跨模型闭环技能：Antigravity 规划与终审、Codex 在文件白名单内实现、全新只读 Codex 独立审查，确定性 SHA-256 门禁拦截空改、死循环与越界修改。`Skill + CLI`
 
 ### 智能体群聊
 
