@@ -325,6 +325,7 @@
 - 🟢 **[Antigravity Plugin for Claude Code (`simplybychris`)](https://github.com/simplybychris/antigravity-plugin-cc)** — 在 Claude Code 内直接调用 `agy` 委派开发任务、执行快速问答或进行跨模型 Code Review。`Claude Code ↔ agy`
 - 🟢 **[agy-harnessless](https://github.com/CLYEH/agy-harnessless)** — 零依赖桥接官方 `agy` CLI 至 Claude Code、Codex 与任意 `SKILL.md` 宿主，支持 `--settings` 硬只读代码审查、对抗评审、音视频/OCR/生图多模态分流及跨仓库会话检索与恢复。`Cross-Harness · Plugin + Skills + CLI`
 - 🔵 **[Hermes Antigravity OAuth](https://github.com/neerazz/hermes-antigravity-oauth)** — 基于官方 `agy` CLI（`npx hermes-antigravity-oauth`，MIT）为 Hermes Agent 接入 Google Antigravity 订阅模型，同时完整保留自定义 `SOUL.md` 人设配置。`Hermes ↔ agy`
+- 🔵 **[gemini-pro-mcp](https://github.com/Muzaqil555/gemini-pro-mcp)** — MIT 开源 MCP 服务器，可从 Claude Code、Cursor、Codex 等客户端调用官方 `agy` CLI，进行只读审查、联网调研和单文件夹编辑；可选浏览器工具通过独立 Chrome 配置操作 Flow 与 Gemini Notebooks。`Cross-Harness · MCP + Plugin + Skill`
 
 ### ACP 与 MCP 接入
 

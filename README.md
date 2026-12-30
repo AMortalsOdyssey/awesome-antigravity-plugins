@@ -325,6 +325,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[Antigravity Plugin for Claude Code (`simplybychris`)](https://github.com/simplybychris/antigravity-plugin-cc)** — Invoke `agy` directly inside Claude Code to delegate tasks, run quick prompts, or request cross-model code reviews. `Claude Code ↔ agy`
 - 🟢 **[agy-harnessless](https://github.com/CLYEH/agy-harnessless)** — Zero-dependency bridge invoking the unmodified `agy` CLI from Claude Code, Codex, and any `SKILL.md` harness for `--settings` read-only reviews, adversarial critique, multimodal audio/video/OCR/image-gen offload, and cross-repo session search & resume. `Cross-Harness · Plugin + Skills + CLI`
 - 🔵 **[Hermes Antigravity OAuth](https://github.com/neerazz/hermes-antigravity-oauth)** — MIT-licensed integration enabling Hermes Agent to run on your Antigravity plan via the official `agy` CLI (`npx hermes-antigravity-oauth`) while preserving custom `SOUL.md` personas. `Hermes ↔ agy`
+- 🔵 **[gemini-pro-mcp](https://github.com/Muzaqil555/gemini-pro-mcp)** — MIT-licensed MCP server that calls the unmodified `agy` CLI from Claude Code, Cursor, Codex and other clients for read-only reviews, web research and single-folder edits. Opt-in browser tools drive Flow and Gemini Notebooks in a separate Chrome profile. `Cross-Harness · MCP + Plugin + Skill`
 
 ### ACP & MCP gateways
 
