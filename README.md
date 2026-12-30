@@ -92,6 +92,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[Anti-Claude](https://github.com/hongqi7/Anti-Claude)** — Brings Claude.app-inspired interleaved step narration, live `TodoWrite` progress cards, and desktop UI rhythm to Antigravity Desktop via zero-patch runtime CDP injection. `Desktop UI`
 - 🟢 **[Antigravity Action Launchpad](https://github.com/404kidwiz/antigravity-action-launchpad)** — Zero-framework inline MCP App (`ui://`) and rules plugin replacing repetitive `"go"` replies with keyboard command pills (`1`–`3`), a hover `Why`/`What` Decision Inspector, `ChoicePicker` chips, and two-step confirmation guardrails. `Cross-Platform · MCP App + Rules`
 - 🟢 **[Liquid AI Cockpit (`liquid-ai-hud`)](https://github.com/idhdi/liquid-ai-hud)** — Liquid-glass Auxiliary Pane HUD showing AI state at a glance (gooey thinking pulse, Fresnel rim light, 3D glass depth, caustics), backed by a local daemon (SSE), zero-dependency Node SDK and DSH bridge verified on real agent events. `Aux Pane Sidecar · Zero-dependency`
+- 🟡 **[Antigravity Studio](https://github.com/Lasckuer/antigravity-studio)** — Local 3-file ASAR patch (clean `app.asar.bak` restore) adding 7-tab native Settings for Antigravity 2.x: 0-CDP Context Cockpit & KV timer, 7 themes & wallpapers, Secret/Command Shield, Privacy Curtain, Prompt Queue, Minimap & live code preview. `Cross-Platform · Desktop UI + Themes`
 
 ---
 

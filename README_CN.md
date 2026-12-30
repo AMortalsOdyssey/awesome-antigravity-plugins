@@ -92,6 +92,7 @@
 - 🔵 **[Anti-Claude](https://github.com/hongqi7/Anti-Claude)** — 通过零改包运行时 CDP 注入，将 Claude.app 风格的边做边说节奏、实时 `TodoWrite` 进度卡片与界面质感引入 Antigravity 桌面端。`Desktop UI`
 - 🟢 **[Antigravity Action Launchpad](https://github.com/404kidwiz/antigravity-action-launchpad)** — 零框架内联 MCP App（`ui://`）与规则插件，以单行快捷键命令条（`1`–`3`）、悬停 `Why`/`What` 决策检视器、`ChoicePicker` 选项芯片与两步确认护栏替代重复输入 `"go"`。`Cross-Platform · MCP App + Rules`
 - 🟢 **[Liquid AI Cockpit（`liquid-ai-hud`）](https://github.com/idhdi/liquid-ai-hud)** — 面向 Antigravity 的液态玻璃辅助栏 HUD：gooey 思考脉冲、菲涅尔边缘光、3D 玻璃景深与焦散漂移，一眼读出 AI 状态；接本地 daemon（SSE）、零依赖 Node SDK 与 DSH bridge，并经真实 agent 事件验证。`Aux Pane Sidecar · 零依赖`
+- 🟡 **[Antigravity Studio](https://github.com/Lasckuer/antigravity-studio)** — 面向 Antigravity 2.x 的 3 文件 ASAR 本地增强套件（支持 `app.asar.bak` 还原），集成原生 7 标签页设置：0-CDP 上下文驾驶舱与 KV 倒计时、7 套主题与动态壁纸、密钥/命令防护、隐私幕布、提示词队列、小地图与代码预览。`Cross-Platform · Desktop UI + Themes`
 
 ---
 
