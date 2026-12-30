@@ -3,7 +3,7 @@
 <img src="assets/banner.svg" width="100%" alt="Awesome Antigravity Plugins — Google Antigravity Sidecars, MCP Apps, HUDs, CLI Statuslines & Skills" />
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-[![Plugins Curated](https://img.shields.io/badge/curated-390%2B%20plugins-f16b36.svg)](#contents)
+[![Plugins Curated](https://img.shields.io/badge/curated-400%2B%20plugins-f16b36.svg)](#contents)
 [![Validate Curated List](https://github.com/biTQ-m/awesome-antigravity-plugins/actions/workflows/validate.yml/badge.svg)](./.github/workflows/validate.yml)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-f59e0b.svg)](./LICENSE)
 
@@ -272,6 +272,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[Codeck (`codeck`)](https://codeck.isdou.dev/)** ([Repo](https://github.com/isdou/codeck)) — Codex-first multi-model orchestration & context handoff MCP server + skill for explicitly delegating tasks to Gemini, Claude, Kimi, Grok & Antigravity with a local SQLite archive and resumable runs. `Cross-Platform · MCP + Skill + CLI`
 - 🟢 **[agy-codex-loop (cagy)](https://github.com/hao405/agy-codex-loop)** — MIT cross-model loop skill: Antigravity plans and final-reviews, Codex implements in a file whitelist, and a fresh read-only Codex independently reviews, with deterministic SHA-256 gates against empty edits, stalls, and scope creep. `Skill + CLI`
 - 🟢 **[Ignis Swarm](https://github.com/magalz/ignis-swarm)** — Zero-dependency MIT workflow plugin for `/swarm`: a panel with board, members and replayable graph, optional workers on your Claude Code plan or API key, test-first tasks, and a final reviewer that sees only the diff. `MCP App + Skills + Hooks`
+- 🟢 **[gemini-mpm](https://github.com/asabadyr/gemini-mpm)** — MIT multi-agent workflow plugin with native PreToolUse/Stop safety hooks, 4 read-only critics, dynamic 3-slot model routing (`mpm-models.py`), 14 slash skills, and a zero-dependency Aux Pane subagent/ETA sidecar. `Hooks + Subagents + Aux Pane Sidecar + Skills`
 
 ### Agent chat
 

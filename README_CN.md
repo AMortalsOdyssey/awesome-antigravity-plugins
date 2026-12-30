@@ -3,7 +3,7 @@
 <img src="assets/banner.svg" width="100%" alt="Awesome Antigravity Plugins — Google Antigravity 插件、UI Sidecar、MCP App、HUD 与技能精选目录" />
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-[![Plugins Curated](https://img.shields.io/badge/已收录-390%2B%20精选插件-f16b36.svg)](#目录导航)
+[![Plugins Curated](https://img.shields.io/badge/已收录-400%2B%20精选插件-f16b36.svg)](#目录导航)
 [![Validate Curated List](https://github.com/biTQ-m/awesome-antigravity-plugins/actions/workflows/validate.yml/badge.svg)](./.github/workflows/validate.yml)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-f59e0b.svg)](./LICENSE)
 
@@ -272,6 +272,7 @@
 - 🟢 **[Codeck (`codeck`)](https://codeck.isdou.dev/)**（[源码仓库](https://github.com/isdou/codeck)） — Codex 优先的多模型编排与上下文接力 MCP 服务及技能，按需显式调用 Gemini、Claude、Kimi、Grok 与 Antigravity，内置本地 SQLite 归档与长任务接力。`Cross-Platform · MCP + Skill + CLI`
 - 🟢 **[agy-codex-loop (cagy)](https://github.com/hao405/agy-codex-loop)** — MIT 跨模型闭环技能：Antigravity 规划与终审、Codex 在文件白名单内实现、全新只读 Codex 独立审查，确定性 SHA-256 门禁拦截空改、死循环与越界修改。`Skill + CLI`
 - 🟢 **[Ignis Swarm](https://github.com/magalz/ignis-swarm)** — 零依赖的 MIT `/swarm` 工作流插件：面板提供看板、成员与可回放的协作图，可选用自己的 Claude Code 订阅或 API Key 运行 worker，任务测试先行，最后由仅查看 diff 的评审者审查。`MCP App + Skills + Hooks`
+- 🟢 **[gemini-mpm](https://github.com/asabadyr/gemini-mpm)** — MIT 多代理工作流插件，提供原生 PreToolUse/Stop 安全钩子、4 个只读审查子代理、动态三槽模型路由（`mpm-models.py`）、14 个斜杠技能及零依赖侧边栏子代理/ETA 监控面板。 `Hooks + Subagents + Aux Pane Sidecar + Skills`
 
 ### 智能体群聊
 
