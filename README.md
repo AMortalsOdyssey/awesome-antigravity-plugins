@@ -62,6 +62,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[Workspace Hub (`workspace-hub`)](https://github.com/ruting2819/workspace-hub)** — Local-first MCP App dashboard for multi-project focus flow trees, timeline swimlanes, 3-track catch-up subway maps, token treemaps, and cross-project file box, with an auto-title `SessionStart` hook (file reveal & break popup are Windows-only). `Cross-Platform · MCP App + MCP + Hooks`
 - 🔵 **[Alook](https://github.com/alookai/alook)** — Open-source (`Apache-2.0`) multiplayer team chat workspace connecting local Antigravity (`agy`), Claude Code, Codex, and OpenCode agents into shared channels with desktop, web, and mobile steering and zero model markup. `Cross-Platform · Desktop App + Daemon`
 - 🔵 **[agy-open-with](https://github.com/Carsonn-Liu/agy_open_with)** — Zero-dependency headless sidecar CDP bridge (exits with Antigravity; no external Node) adding OS-registered apps (icons, default badge, system picker) to file right-click and side-pane `⋮` menus, with opt-in CDP launcher helper; refuses executables. `macOS · Sidecar + Desktop UI`
+- 🔵 **[Quick Snap Chat (`quick-snap-chat`)](https://github.com/supercai0125/quick-snap-chat)** — Global hotkey screenshot sidecar: press dual Alt (Windows `WH_KEYBOARD_LL`) or dual Command (macOS `CGEventTap`, 0% idle CPU) to capture the active window, bring Antigravity to front, open a new chat, and paste the screenshot. `Windows / macOS · Sidecar + Skill`
 
 ### Voice & alerts
 

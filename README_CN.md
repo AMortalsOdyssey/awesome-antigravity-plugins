@@ -62,6 +62,7 @@
 - 🟢 **[Workspace Hub (`workspace-hub`)](https://github.com/ruting2819/workspace-hub)** — 纯本地运行的 MCP App 看板：支持多项目聚焦流图、时间泳道、三轨前情回溯地铁图、Token 体积树图与跨项目文件盒，含默认 `SessionStart` 自动命名钩子（文件定位与休息弹窗仅限 Windows）。`Cross-Platform · MCP App + MCP + Hooks`
 - 🔵 **[Alook](https://github.com/alookai/alook)** — `Apache-2.0` 开源多人团队协作聊天工作台，将本地 Antigravity（`agy`）、Claude Code、Codex 与 OpenCode 接入共享频道，支持桌面、Web 与移动端协同操控且零模型加价。`Cross-Platform · Desktop App + Daemon`
 - 🔵 **[agy-open-with](https://github.com/Carsonn-Liu/agy_open_with)** — 零依赖无头 Sidecar CDP 桥接插件（随 Antigravity 同生同灭、无需外部 Node），为文件链接右键与右侧栏 `⋮` 菜单追加系统已注册外部应用（真实图标、默认标记、系统选择器），内置可选 CDP 启动助手且拒绝启动可执行文件。`macOS · Sidecar + Desktop UI`
+- 🔵 **[Quick Snap Chat (`quick-snap-chat`)](https://github.com/supercai0125/quick-snap-chat)** — 全局双键截屏并新建对话上传 Sidecar：同时按下双 Alt（Windows）或双 Command（macOS `CGEventTap` 事件驱动、空闲 0% CPU），截取活动窗口、唤醒 Antigravity 新建会话并自动粘贴图片。`Windows / macOS · Sidecar + Skill`
 
 ### 语音与提醒
 
