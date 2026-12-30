@@ -274,6 +274,7 @@
 - 🟢 **[agy-codex-loop (cagy)](https://github.com/hao405/agy-codex-loop)** — MIT 跨模型闭环技能：Antigravity 规划与终审、Codex 在文件白名单内实现、全新只读 Codex 独立审查，确定性 SHA-256 门禁拦截空改、死循环与越界修改。`Skill + CLI`
 - 🟢 **[Ignis Swarm](https://github.com/magalz/ignis-swarm)** — 零依赖的 MIT `/swarm` 工作流插件：面板提供看板、成员与可回放的协作图，可选用自己的 Claude Code 订阅或 API Key 运行 worker，任务测试先行，最后由仅查看 diff 的评审者审查。`MCP App + Skills + Hooks`
 - 🟢 **[gemini-mpm](https://github.com/asabadyr/gemini-mpm)** — MIT 多代理工作流插件，提供原生 PreToolUse/Stop 安全钩子、4 个只读审查子代理、动态三槽模型路由（`mpm-models.py`）、14 个斜杠技能及零依赖侧边栏子代理/ETA 监控面板。 `Hooks + Subagents + Aux Pane Sidecar + Skills`
+- 🔵 **[ChronoVM Swarm](https://github.com/apenugon/chronovm/tree/main/plugins/chronovm-antigravity)**（[源码仓库](https://github.com/apenugon/chronovm)） — Apache-2.0 插件（`plugins/chronovm-antigravity`），接入托管 ChronoVM Streamable HTTP MCP 服务（4 个免注册只读工具及可选商业 KVM 微虚拟机），支持约 2 ms Merkle 分叉、三路集群合并、Wasm 隔离与 `$0/hr` 审批冻结。 `MCP + Skill`
 
 ### 智能体群聊
 
