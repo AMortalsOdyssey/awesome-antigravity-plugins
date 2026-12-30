@@ -503,6 +503,7 @@
 - 🔵 **[Mearl](https://github.com/mearlhq/mearl)** — 开源（`Apache-2.0`）本地 CLI、Skill 与可选 MCP 服务，让 Antigravity 复用已登录 Chrome 标签页与 Cookie，支持抓包、实时 Mock 与桌面/手机 Provider 扩展。`Cross-Platform · Skill + CLI + MCP`
 - 🔵 **[antigravity-browser-use](https://github.com/TanNguyen234/antigravity-browser-use)** — 复用真实 Chrome 登录态的 CDP 封装（63→21 工具），支持四通道路由、`semantic_v2` 快照压缩、标签页边框与 URL 安全拦截。`跨平台 · MCP + Hooks + Skill`
 - 🔵 **[playsector](https://github.com/natanr123/playsector)** — MIT 插件与 `SKILL.md`：为 Playwright 提供长期保持登录的命名会话，每个账号使用独立的 Chrome 配置文件，经本机 CDP 同时操作多个账号；登录由用户在未开放调试端口的窗口中完成，并支持导出 storage state。`跨平台 · Skill + CLI`
+- 🔵 **[browser-sense](https://github.com/Veer376/browser-sense)** — Apache-2.0 技能与 Playwright CLI 封装：智能体休眠等待网页变化（登录、回复、刷新后的新状态），变化后自动唤醒；可在页面内放置自己的按钮，用户也能直接在页面里留言。`跨平台 · Skill + CLI`
 
 | 插件名称 | Catalog ID | 核心能力 |
 | :--- | :--- | :--- |
