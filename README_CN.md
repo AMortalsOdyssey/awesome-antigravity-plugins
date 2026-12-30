@@ -309,6 +309,7 @@
 - 🟢 **[Pi Plugin for Antigravity](https://github.com/hhelibeb/pi-plugin-antigravity)** — 将 Google Antigravity（CLI 与 Desktop/IDE）连接至本地 Pi coding agent CLI（`pi --mode json`），支持只读代码审查、对抗性架构评审与最小权限白名单任务委派。`agy → Pi · Plugin + Skills`
 - 🟢 **[Claude Code Sessions (`cc-socks-mcp`)](https://github.com/hokanosekai/cc-socks-mcp)** — 零依赖 Python 标准库 MCP 服务，通过原生 `cc-socks` Unix 套接字桥接活跃 Claude Code 终端与无头 `claude -p` 子代理，附带 SSE 自动唤醒侧栏（`ui/message`）与 `wait-inbox` 监听。`macOS / Linux · MCP App + MCP + Skill`
 - 🟢 **[Codex Pair (`codex-pair`)](https://github.com/kks2385/antigravity-codex-pair)** — 零依赖的 Antigravity 与本机 OpenAI Codex（`app-server`）双向桥接插件，内置 `Codex Live` 实时侧栏、隔离 Git 草稿差异审阅、原生代码审查、桌面端线程直达与双语 MCP App 控制台。`Aux Pane Sidecar + MCP App + Skills + Rules`
+- 🟢 **[Antigravity Codex Plugin](https://github.com/Yixuan0430/antigravity-codex-plugin)** — 零依赖（`MIT`）本地 MCP App 插件，直连官方 OpenAI Codex（`app-server --stdio`），提供全屏与侧栏对话工作台、Tab 虚字自动补全、推理档位滑块、轮次缩略导航与 5 个模型可见工具。`Cross-Platform · MCP App + Skill`
 
 ### 从其他工具调用 agy
 

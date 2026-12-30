@@ -309,6 +309,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[Pi Plugin for Antigravity](https://github.com/hhelibeb/pi-plugin-antigravity)** — Connects Google Antigravity (`agy` CLI & Desktop/IDE) to the local Pi coding agent CLI (`pi --mode json`) for read-only code review, adversarial design review, and least-privilege task delegation with zero external dependencies. `agy → Pi · Plugin + Skills`
 - 🟢 **[Claude Code Sessions (`cc-socks-mcp`)](https://github.com/hokanosekai/cc-socks-mcp)** — Zero-dependency Python stdlib MCP server bridging live Claude Code terminals over native `cc-socks` peer Unix sockets and headless `claude -p` subagents, with an Auto-wake MCP App side panel (`ui/message` SSE push) and a `wait-inbox` watcher. `macOS / Linux · MCP App + MCP + Skill`
 - 🟢 **[Codex Pair (`codex-pair`)](https://github.com/kks2385/antigravity-codex-pair)** — Zero-dependency bidirectional bridge between Antigravity and local OpenAI Codex (`app-server`) with a `Codex Live` sidecar, isolated Git drafts, code review, Desktop deep links, and a bilingual MCP App console. `Aux Pane Sidecar + MCP App + Skills + Rules`
+- 🟢 **[Antigravity Codex Plugin](https://github.com/Yixuan0430/antigravity-codex-plugin)** — Zero-dependency (`MIT`) MCP App embedding local official OpenAI Codex (`app-server --stdio`) inside Antigravity with full-page & sidebar UI, ghost-text Tab autocomplete, effort stepper, Turn Minimap, and 5 model-visible tools. `Cross-Platform · MCP App + Skill`
 
 ### Connect to agy
 
