@@ -254,6 +254,7 @@
 - 🟢 **[Antigravity Rail](https://github.com/Lynn-zy/antigravity-rail)** — 零依赖 Agent 行为护栏插件：结合动态 `AGENTS.md`、三个 fail-open Hook 与侧边栏面板，提供分段写入档位、先回话与途中汇报（含可点击文件链接）及 9 种非拉丁脚本工具摘要语言匹配。`Cross-Platform · Aux Pane Sidecar + Hooks + Rules`
 - 🟢 **[CCL Skills](https://github.com/ccoalm/ccl-skills)** — Apache-2.0 插件：33 个技能，覆盖规划、排错、测试与评审；钩子要求改动在 Git worktree 中进行，合并前须经用户同意。评审可能把改动发给本机已装的其他 AI CLI。`Skills + Hooks`
 - 🟢 **[antigravity-workflows](https://github.com/shinpr/antigravity-workflows)** — 包含 18 个软件开发工作流的 Antigravity CLI 插件。不同的代理分别负责实现和代码审查，主代理判断哪些问题需要修复，哪些建议只会增加不必要的代码。 `Subagents + Skills`
+- 🟢 **[Primitive First Worker](https://github.com/primitivesystemsdev/examples/releases/tag/antigravity-v1.0.0)** （[源码仓库](https://github.com/primitivesystemsdev/examples)） — 用 `first-worker-trial-1.0.0.zip` 或克隆仓库中的 `examples/antigravity/` 试跑 Node.js 后台任务。把示例发票存入本地 SQLite 队列，关闭终端，再用 `/try-first-worker` 核对原工作目录并生成报表。 `macOS / Linux · Skill`
 
 ### 多智能体编排
 
