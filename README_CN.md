@@ -118,6 +118,7 @@
 - 🟢 **[Antigravity MC Theme](https://github.com/ballShell/antigravity-mc-theme)** — 会动的方块世界像素主题，含主世界、下界、末地、溶洞、远古城市五个场景，每次打开随机切换，界面与代码配色同步变化，主世界天空跟随北京时间；支持浅色与深色，不注入。`macOS · Theme + Sidecar · MIT`
 - 🟢 **[Cosmic Horizons](https://github.com/javamercy/antigravity-themes)** — 配对深浅色原生 WCAG AA 宇宙 UI 主题包，含定制 Home/Chat WebP 壁纸、高对比度配色与可选主题安装脚本。`Theme Plugin · MIT`
 - 🔵 **[Hakiaura](https://github.com/ffainy/Hakiaura)** — 通过本地 CDP 注入实现的多主题磨砂玻璃界面套件：内置深浅双主题预设、排版引擎、元素周期表选模器、像素哈基米桌宠与 WebGL2 互动首页舞台。`Desktop · Theme + Sidecar + HUD`
+- 🟢 **[Breaking Bad Theme (`heisenberg-workbench`)](https://github.com/xspmt/agy-theme-breaking-bad-workbench)** — 《绝命毒师》像素风深浅双色动态主题（`MIT`），通过 Python 标准库生命周期钩子将实验室壁纸与纯度进度条同步至五种智能体状态（完成时达 99.1%），零改包与零 CDP 注入。`Cross-Platform · Theme + Hooks`
 
 ### 中文汉化
 

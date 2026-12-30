@@ -118,6 +118,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[Antigravity MC Theme](https://github.com/ballShell/antigravity-mc-theme)** — Animated pixel-art light and dark theme with five Minecraft-inspired scenes. Each app launch picks a random scene and matching UI and syntax colors; the Overworld sky follows Beijing time. No injection. `macOS · Theme + Sidecar · MIT`
 - 🟢 **[Cosmic Horizons](https://github.com/javamercy/antigravity-themes)** — Paired Dark and Light native WCAG AA cosmic UI themes with custom Home and Chat WebP backdrops, Strong contrast tokens, and a selective theme installer. `Theme Plugin · MIT`
 - 🔵 **[Hakiaura](https://github.com/ffainy/Hakiaura)** — Multi-theme frosted-glass UI/UX suite via local CDP injection with dark/light presets, typography engine, periodic-table model selector, pixel Hakimi desktop mascot, and WebGL2 home stage. `Desktop · Theme + Sidecar + HUD`
+- 🟢 **[Breaking Bad Theme (`heisenberg-workbench`)](https://github.com/xspmt/agy-theme-breaking-bad-workbench)** — Animated pixel-art Breaking Bad dark and light themes (`MIT`) whose Python stdlib lifecycle hooks sync the lab wallpaper and purity progress bar across five agent states up to 99.1% Done, with zero CDP injection. `Cross-Platform · Theme + Hooks`
 
 ### Chinese localization
 
