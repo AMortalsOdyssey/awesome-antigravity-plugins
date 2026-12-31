@@ -374,6 +374,7 @@
 - 🔵 **[MarsEdge](https://marsedge.vip/spread/mcp/)**（[源码仓库](https://github.com/akgod/marsedge-mcp)） — MIT 插件，含免 Key 远程 Streamable HTTP MCP、本地 `stdio`、`.mcp.json` 与 `SKILL.md`，查询 15 所 1 秒永续价差、13 所资费年化与 4 腿净利模拟。`MCP + Skill`
 - 🔵 **[BlenderAPI](https://blenderapi.com/mcp)**（[源码仓库](https://github.com/BlenderAPI/blenderapi-mcp)） — MIT 插件，提供远程 Streamable HTTP MCP 服务，用于 Blender Cycles 与 EEVEE Next 渲染，含 `SKILL.md` 与 `.mcp.json` 配置（需 API Key）。`Remote MCP`
 - 🔵 **[CarsXE](https://github.com/carsxe/carsxe-mcp-server)** — MIT 插件（含 `mcp_config.json` 与 16 项技能），通过 OAuth 2.1 + PKCE 连接 CarsXE 托管的车辆数据远程 MCP 服务：支持 VIN 与车牌解码、车型规格、市场估价、历史记录、安全召回、实拍图、OBD 故障码与 VIN OCR。`Remote MCP + 16 Skills`
+- 🔵 **[ChatAPI WeChat](https://github.com/chatapi-site/wechat-mcp/tree/main/plugins/chatapi-wechat)**（[源码仓库](https://github.com/chatapi-site/wechat-mcp)） — MIT 插件（含 `plugin.json`、`mcp_config.json` 与 `SKILL.md`），经 OAuth 2.1 + PKCE 连接托管个人微信远程 MCP（服务端闭源）：读未读消息与原图文件、确认后发送与群 @、扫码登录及 Webhook。`Remote MCP + Skill`
 
 | 插件名称 | Catalog ID | 核心能力 |
 | :--- | :--- | :--- |
