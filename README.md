@@ -92,7 +92,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[Anti-Claude](https://github.com/hongqi7/Anti-Claude)** — Brings Claude.app-inspired interleaved step narration, live `TodoWrite` progress cards, and desktop UI rhythm to Antigravity Desktop via zero-patch runtime CDP injection. `Desktop UI`
 - 🟢 **[Antigravity Action Launchpad](https://github.com/404kidwiz/antigravity-action-launchpad)** — Zero-framework inline MCP App (`ui://`) and rules plugin replacing repetitive `"go"` replies with keyboard command pills (`1`–`3`), a hover `Why`/`What` Decision Inspector, `ChoicePicker` chips, and two-step confirmation guardrails. `Cross-Platform · MCP App + Rules`
 - 🟢 **[Liquid AI Cockpit (`liquid-ai-hud`)](https://github.com/idhdi/liquid-ai-hud)** — Liquid-glass Auxiliary Pane HUD showing AI state at a glance (gooey thinking pulse, Fresnel rim light, 3D glass depth, caustics), backed by a local daemon (SSE), zero-dependency Node SDK and DSH bridge verified on real agent events. `Aux Pane Sidecar · Zero-dependency`
-- 🟡 **[Antigravity Studio](https://github.com/Lasckuer/antigravity-studio)** — Local 3-file ASAR patch (clean `app.asar.bak` restore) adding 7-tab native Settings for Antigravity 2.x: 0-CDP Context Cockpit & KV timer, 7 themes & wallpapers, Secret/Command Shield, Privacy Curtain, Prompt Queue, Minimap & live code preview. `Cross-Platform · Desktop UI + Themes`
+- 🟡 **[Antigravity Studio (`Lasckuer`)](https://github.com/Lasckuer/antigravity-studio)** — Local 3-file ASAR patch (clean `app.asar.bak` restore) adding 7-tab native Settings for Antigravity 2.x: 0-CDP Context Cockpit & KV timer, 7 themes & wallpapers, Secret/Command Shield, Privacy Curtain, Prompt Queue, Minimap & live code preview. `Cross-Platform · Desktop UI + Themes`
 
 ---
 
@@ -764,6 +764,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[agy-switcher](https://github.com/ParsifalC/agy-switcher)** — Pure-local Swift CLI for switching Google Antigravity Desktop 2.x accounts on macOS and Windows with zero network calls, non-revoking onboarding, native Keychain/DPAPI storage, transactional rollback, and PBKDF2+AES-256-GCM cross-device export/import. `Swift CLI`
 - 🔵 **[agy-gateway](https://github.com/sobamemil/agy-gateway)** — Local multi-account gateway and ACP multiplexer wrapping the unmodified official `agy` CLI with isolated per-account homes, automatic mid-session quota failover, expiring-window auto routing, sticky prompt cache, OpenAI `/v1`, and an EN/KO web console. `Node.js · ACP + CLI Gateway`
 - 🔵 **[Antigravity Quick Switcher](https://github.com/itsatnorz/antigravity-quick-switcher)** — Native C++20/Win32 Windows app for one-click Antigravity account switching, with live quota/reset view, best-account suggestion, Smart Handoff prompt, backup and rollback. Fully offline, Persian RTL + English UI. `Windows · Desktop App + IDE Extension`
+- 🔵 **[Antigravity Studio (`yuzhiqiang1993`)](https://github.com/yuzhiqiang1993/antigravity-studio)** — Pure Go native desktop gateway for Antigravity App, IDE, CLI, and VS Code: 34+ BYOK presets keeping full context, Composer HUD & sprites, Account Vault with isolated browsers, optional multi-account pool, and `studioctl` MCP. `Go · Desktop + HUD + MCP`
 
 ### Local setup
 

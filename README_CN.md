@@ -92,7 +92,7 @@
 - 🔵 **[Anti-Claude](https://github.com/hongqi7/Anti-Claude)** — 通过零改包运行时 CDP 注入，将 Claude.app 风格的边做边说节奏、实时 `TodoWrite` 进度卡片与界面质感引入 Antigravity 桌面端。`Desktop UI`
 - 🟢 **[Antigravity Action Launchpad](https://github.com/404kidwiz/antigravity-action-launchpad)** — 零框架内联 MCP App（`ui://`）与规则插件，以单行快捷键命令条（`1`–`3`）、悬停 `Why`/`What` 决策检视器、`ChoicePicker` 选项芯片与两步确认护栏替代重复输入 `"go"`。`Cross-Platform · MCP App + Rules`
 - 🟢 **[Liquid AI Cockpit（`liquid-ai-hud`）](https://github.com/idhdi/liquid-ai-hud)** — 面向 Antigravity 的液态玻璃辅助栏 HUD：gooey 思考脉冲、菲涅尔边缘光、3D 玻璃景深与焦散漂移，一眼读出 AI 状态；接本地 daemon（SSE）、零依赖 Node SDK 与 DSH bridge，并经真实 agent 事件验证。`Aux Pane Sidecar · 零依赖`
-- 🟡 **[Antigravity Studio](https://github.com/Lasckuer/antigravity-studio)** — 面向 Antigravity 2.x 的 3 文件 ASAR 本地增强套件（支持 `app.asar.bak` 还原），集成原生 7 标签页设置：0-CDP 上下文驾驶舱与 KV 倒计时、7 套主题与动态壁纸、密钥/命令防护、隐私幕布、提示词队列、小地图与代码预览。`Cross-Platform · Desktop UI + Themes`
+- 🟡 **[Antigravity Studio (`Lasckuer`)](https://github.com/Lasckuer/antigravity-studio)** — 面向 Antigravity 2.x 的 3 文件 ASAR 本地增强套件（支持 `app.asar.bak` 还原），集成原生 7 标签页设置：0-CDP 上下文驾驶舱与 KV 倒计时、7 套主题与动态壁纸、密钥/命令防护、隐私幕布、提示词队列、小地图与代码预览。`Cross-Platform · Desktop UI + Themes`
 
 ---
 
@@ -764,6 +764,7 @@
 - 🔵 **[agy-switcher](https://github.com/ParsifalC/agy-switcher)** — 面向 Google Antigravity Desktop 2.x 的纯本地 Swift CLI 多账号切换工具（macOS / Windows），零网络请求、无号池不分发，支持无损添号（不吊销旧 Token）、系统钥匙串/DPAPI 加密、事务自动回滚及跨设备加密迁移。`Swift CLI`
 - 🔵 **[agy-gateway](https://github.com/sobamemil/agy-gateway)** — 本地多账号网关与 ACP 多路复用器，封装未修改的官方 `agy` CLI，支持按账号隔离主目录、会话中自动配额故障转移、临期窗口自动路由、粘性提示缓存、OpenAI `/v1` 接口及英/韩双语 Web 控制台。`Node.js · ACP + CLI Gateway`
 - 🔵 **[Antigravity Quick Switcher](https://github.com/itsatnorz/antigravity-quick-switcher)** — 原生 C++20/Win32 Windows 应用，一键切换 Antigravity 账号，实时查看配额与重置时间，自动推荐最佳账号并生成交接提示，支持备份与回滚。完全离线，波斯语 RTL 与英文界面。`Windows · 桌面应用 + IDE 扩展`
+- 🔵 **[Antigravity Studio (`yuzhiqiang1993`)](https://github.com/yuzhiqiang1993/antigravity-studio)** — 纯 Go 原生桌面网关，覆盖 App / IDE / CLI / VS Code：34+ BYOK 模型接入且不丢上下文、Composer HUD 与像素精灵、账号密码本与独立浏览器、可选多号调度及 `studioctl` MCP。`Go · Desktop + HUD + MCP`
 
 ### 安装与环境隔离
 
