@@ -382,6 +382,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[MarsEdge](https://marsedge.vip/en/spread/mcp/)** ([Repo](https://github.com/akgod/marsedge-mcp)) — MIT plugin with a keyless remote Streamable HTTP MCP server, local `stdio` package, `.mcp.json`, and `SKILL.md` for 1s perpetual futures spreads, 13-venue funding carry APR, and 4-leg PnL simulation across 15 exchanges. `MCP + Skill`
 - 🔵 **[BlenderAPI](https://blenderapi.com/mcp)** ([Repo](https://github.com/BlenderAPI/blenderapi-mcp)) — MIT plugin with a remote Streamable HTTP MCP server for Blender Cycles and EEVEE Next rendering, with `SKILL.md` and `.mcp.json` config (API key required). `Remote MCP`
 - 🔵 **[CarsXE](https://github.com/carsxe/carsxe-mcp-server)** — MIT plugin (`mcp_config.json` + 16 skills) connecting CarsXE's hosted Streamable HTTP MCP server (OAuth 2.1 + PKCE) for vehicle data: VIN and license plate decoding, specs, market value, history, safety recalls, images, OBD codes, and VIN OCR. `Remote MCP + 16 Skills`
+- 🟡 **[ChatAPI WeChat](https://github.com/chatapi-site/wechat-mcp/tree/main/plugins/chatapi-wechat)** ([Repo](https://github.com/chatapi-site/wechat-mcp)) — MIT plugin (`plugin.json`, `mcp_config.json`, `SKILL.md`) connecting ChatAPI's unofficial closed-source cloud personal WeChat MCP (OAuth 2.1 + PKCE; QR login hosted on third-party server — account/privacy risk) for chats, HD media, confirmed sends, @mentions, and webhooks. `Remote MCP + Skill`
 
 | Plugin | Catalog ID | Highlights |
 | :--- | :--- | :--- |
