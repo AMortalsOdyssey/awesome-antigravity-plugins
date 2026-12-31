@@ -342,6 +342,7 @@
 - 🟢 **[agy-mcp (`tphakala`)](https://github.com/tphakala/agy-mcp)** — 轻量级 `agy` CLI MCP 封装服务，内置异步任务监管与完成唤醒通知，适配 Claude Code、Cursor 与 Cline。`MCP Server`
 - 🔵 **[DSH AGY Link](https://github.com/amlyczz/dsh-agy-link)** — 将 Google Antigravity（`agy` CLI 与 `agy acp`）接入 DeepSeek Harness，支持按模型族多账号配额池化、流式思考/工具动态展示与对话内生图。`DeepSeek Harness ↔ agy`
 - 🟢 **[Antigravity Tavern Plugin（酒馆桥接插件）](https://github.com/Stalker457/antigravity-tavern-plugin)** — Apache-2.0 合规桥接插件，通过官方 `agy acp --stdio` 无魔改接入原版 SillyTavern，支持 Aux Pane、无头 CLI 与 Docker/NAS 部署，内置回环鉴权、双层禁工具与三层提示词编排。`跨平台 · Sidecar + ACP + Hooks`
+- 🟢 **[Agy Code (`boymep.agy-code`)](https://github.com/boymep/agy-code)** — 零依赖 `MIT` 开源 VS Code 扩展，直连官方无魔改 `agy acp --stdio`，提供多标签页对话、会话侧栏、原生 Diff、5h/7d 配额监控及内置 `/models`、`/mcp`、`/permissions`、`/usage`、`/remote` 面板。`跨平台 · VS Code 扩展 + ACP`
 
 ---
 
