@@ -8,7 +8,7 @@
 
 ## Checklist
 
-- [ ] Added or updated the entry in **both** [`README.md`](./README.md) (English) and [`README_CN.md`](./README_CN.md) (Simplified Chinese) under the exact same sub-section and relative position.
+- [ ] Added or updated the entry in **both** [`README.md`](../README.md) (English) and [`README_CN.md`](../README_CN.md) (Simplified Chinese) under the exact same sub-section and relative position.
 - [ ] Listed the plugin once under its main use. Community bullets precede the Marketplace table with Catalog IDs.
 - [ ] For community plugins, followed the concise single-bullet format (description after ` — ` ≤ 300 chars EN / ≤ 180 chars ZH, single trailing `` `...` `` tag chip, no inline `**bold**` in description, and no marketing superlatives).
 - [ ] Appended `(\`github-handle\`)` if the plugin shares a base name with an existing entry.
