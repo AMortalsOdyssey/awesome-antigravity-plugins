@@ -155,6 +155,7 @@
 - 🔵 **[GeminiReset](https://www.geminireset.net/)** — 托管型 Antigravity 配额重置公告追踪站：19 次已核实重置，均附原帖；提供免费免密钥 JSON API、RSS、iCal 与只读远程 MCP 服务。`Web tracker · Remote MCP`
 - 🔵 **[Antigravity Reset Tracker](https://reset-antigravity.com/zh/)**（[源码仓库](https://github.com/NileDD/antigravity-resets)） — 开源五语（英/简中/繁中/日/韩）Antigravity 全球配额重置追踪站，含 X Snowflake 实锤归档、Banked Reset 指南、邮件/RSS 提醒、动态徽章及免密钥 CC BY 4.0 JSON API。`Web Tracker · API + Badge`
 - 🟢 **[Antigravity Limit Notifier (`antigravity-limit-notifier`)](https://github.com/yehancha/antigravity-limit-notifier)** — 零依赖 Python 命令行工具，通过可选系统原生定时任务（`launchd`、`systemd --user`、任务计划程序）调用 `agy usage --json` 对比均匀消耗安全线，超速时发送含预计耗尽与建议恢复时间的防重桌面通知。`Cross-Platform · CLI`
+- 🟢 **[Antigravity Usage Limit Widget (`antigravity-usage-limit-widget`)](https://github.com/sv26000/antigravity-usage-limit-widget)** — 跨平台 PySide6 悬浮卡片与胶囊小组件，调用 `agy --no-server usage --json` 展示 5 小时/周配额、重置倒计时、消耗速率标尺、低额度托盘提醒与 3 套主题（零直连网络请求）。`Cross-Platform · Desktop HUD`
 
 ### 实时用量监控
 

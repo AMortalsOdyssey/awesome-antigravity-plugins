@@ -155,6 +155,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[GeminiReset](https://www.geminireset.net/)** — Hosted tracker of public Antigravity quota-reset announcements: 19 verified resets, each linked to its original post, with a free keyless JSON API, RSS, iCal and a read-only remote MCP server (`/mcp`). `Web tracker · Remote MCP`
 - 🔵 **[Antigravity Reset Tracker](https://reset-antigravity.com/)** ([Repo](https://github.com/NileDD/antigravity-resets)) — Open-source 5-locale (`EN` / `zh-CN` / `zh-Hant` / `JA` / `KO`) Antigravity global quota reset tracker with verified X Snowflake archives, Banked Reset guide, email/RSS alerts, SVG badge, and keyless CC BY 4.0 JSON API. `Web Tracker · API + Badge`
 - 🟢 **[Antigravity Limit Notifier (`antigravity-limit-notifier`)](https://github.com/yehancha/antigravity-limit-notifier)** — Zero-dependency Python CLI checking `agy usage --json` on an opt-in OS schedule (`launchd`, `systemd --user`, Task Scheduler) against an even-usage safe floor, sending desktop alerts with projected Blocked-by and Safe-to-resume times and smart deduplication. `Cross-Platform · CLI`
+- 🟢 **[Antigravity Usage Limit Widget (`antigravity-usage-limit-widget`)](https://github.com/sv26000/antigravity-usage-limit-widget)** — Cross-platform PySide6 floating card and compact pill showing `agy --no-server usage --json` 5h/weekly quotas, reset countdowns, pace ticks, low-quota tray alerts, and 3 themes (zero direct network calls). `Cross-Platform · Desktop HUD`
 
 ### Live monitors
 
