@@ -589,6 +589,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[Magic Hour](https://magichour.ai/mcp)** ([Repo](https://github.com/magichourhq/skills)) — MIT plugin with 23 skills to make and edit videos, images and audio: image to video, face swap, lip sync, dubbing and Remotion scenes. Connect Magic Hour's hosted MCP or CLI separately to generate; jobs use Magic Hour credits. `Skills`
 - 🔵 **[Bump.fm Artist Audio & Rig Tools](https://github.com/BumpIntoPresent/bump-tools-mcp)** — MIT plugin, 8 modular `SKILL.md` packs, and Streamable HTTP MCP (`https://tools.bump.fm/api/mcp`, 36 tools) for non-AI mastering, LUFS, cover art, stem prep, royalty CSV audits, mix QC, DJ/stage rig, tuner, and MIDI; requires a free Bump.fm account. `Remote MCP + Skills`
 - 🟢 **[AGY Bili Reader (`agy-bili`)](https://github.com/HFZL4444/agy-bili)** — 100% read-only, transcript-first Bilibili plugin & MCP server: direct-first proxy bypass, auto-refresh QR login, official AI summaries, paged subtitles, hot/latest comments, history feeds, and FFmpeg storyboards/audio. `Cross-Platform · MCP + Skill + Rules`
+- 🔵 **[Arcmira](https://arcmira.com/mcp)** ([Repo](https://github.com/arcmira/mcp)) — Apache-2.0 plugin (`plugin.json`, `SKILL.md`, `gemini-extension.json`) wired to Arcmira's Streamable HTTP MCP (`https://mcp.arcmira.com/mcp`) for YouTube and podcast transcript search, speaker clips, and alerts; 600 free credits/mo, no card. `Remote MCP + Skills`
 
 ---
 

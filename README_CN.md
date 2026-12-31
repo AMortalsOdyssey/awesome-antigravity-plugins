@@ -589,6 +589,7 @@
 - 🔵 **[Magic Hour](https://magichour.ai/mcp)**（[源码仓库](https://github.com/magichourhq/skills)） — MIT 插件，含 23 个技能，用于制作和编辑视频、图片与音频，包括图生视频、换脸、对口型、配音和 Remotion 场景。生成内容需另行连接 Magic Hour 托管 MCP 或 CLI，并消耗 Magic Hour 积分。`Skills`
 - 🔵 **[Bump.fm Artist Audio & Rig Tools](https://github.com/BumpIntoPresent/bump-tools-mcp)** — MIT 插件、8 个模块化 `SKILL.md` 与 Streamable HTTP MCP（`https://tools.bump.fm/api/mcp`，36 工具），覆盖非 AI 母带、LUFS、封面、分轨、版税 CSV 审计、混音质检、DJ/舞台与吉他硬件工具，需免费 Bump.fm 账号。`远程 MCP + Skills`
 - 🟢 **[AGY Bili Reader（`agy-bili`）](https://github.com/HFZL4444/agy-bili)** — 100% 只读、字幕优先的 B 站插件与 MCP 服务：默认直连防 -352 风控、本地扫码自动续期、官方 AI 摘要与分页字幕、热评/最新评论雷达、观看历史直读及 FFmpeg 6 宫格故事板与音轨提取。`跨平台 · MCP + Skill + Rules`
+- 🔵 **[Arcmira](https://arcmira.com/mcp)**（[源码仓库](https://github.com/arcmira/mcp)） — Apache-2.0 插件（含 `plugin.json`、`SKILL.md` 与 `gemini-extension.json`），对接托管 Streamable HTTP MCP（`https://mcp.arcmira.com/mcp`），支持 YouTube 与播客字幕检索与监控；每月 600 免费积分免绑卡。`远程 MCP + Skills`
 
 ---
 
